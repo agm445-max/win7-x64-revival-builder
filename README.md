@@ -27,7 +27,7 @@ Kit modular, auditable y de código abierto para construir dos artefactos comple
 
 ## Lo que este proyecto no hace
 
-- No incluye ni enlaza cracks, activadores, claves genéricas ni herramientas de evasión de licencias. La activación válida (OEM/SLIC del equipo o licencia propia) es responsabilidad del usuario.
+- No incluye ni enlaza cracks, activadores, claves genéricas ni herramientas de evasión de licencias. La activación válida (clave propia de Windows 7 Ultimate) es responsabilidad del usuario.
 - No distribuye binarios de Microsoft, Simplix, CoolStar, UefiSeven, Supermium, VxKex-NEXT, SDIO ni de otros terceros. Los insumos los aporta el usuario en `sources\`.
 - No se ha probado todavía una instalación real en VM ni en hardware físico. Las mitigaciones están codificadas, pero Windows 7 está fuera de soporte; ninguna configuración lo convierte en un sistema seguro o universalmente compatible.
 - No es un producto oficial de Microsoft, Google, MrChromebox ni de los proyectos comunitarios mencionados.
@@ -100,7 +100,8 @@ Los scripts destino de `modpack\`, más `core_postinstall\Verify-Build.ps1` e `I
 
 ## Insumos que debe aportar el usuario
 
-- `sources\iso\`: ISO oficial limpia de Windows 7 SP1 x64 (edición Professional objetivo).
+- `sources\iso\`: ISO limpia de Windows 7 SP1 x64 con la edición objetivo (predeterminada: **Ultimate**, en un solo índice).
+- `sources\langpacks\es-ES\lp.cab`: paquete de idioma español oficial (KB2483139 x64, extraído del instalador de Microsoft). Se integra antes de las actualizaciones; solo para Ultimate/Enterprise.
 - `sources\updates\`: KB4490628, KB4474419, KB2999226, KB3140245, KB3191566, KB2990941 y KB3087873 en variantes x64. Con `"updateSource": "microsoft-rollup"` (predeterminado) se usan además, desde el Catálogo de Microsoft, en `hotfixes\` y con prefijo de orden: `01_` KB4536952 (SSU), `02_` KB4534310 (rollup final público, enero 2020), `03_` KB4019990, `04_` KB4532945 (.NET 3.5.1). `UpdatePack7R2*.exe` solo hace falta con `"updateSource": "simplix"` (no recomendado: instala ESU sin licencia).
 - `sources\apps\`: además, `ndp48-kb4532941-x64*.exe` (rollup final de .NET 4.8) que el ModPack aplica tras instalar .NET 4.8.
 - `sources\drivers\`: `usb3`, `nvme`, `ahci`, `chromebook`, `lan`, `wifi`; `sdio_packs` para el ModPack; `acpi` solo si se habilita el parche experimental. Para Chromebook se recomienda la convención `chromebook\boot` (eMMC/EC para WinPE) y `chromebook\system` (resto para el sistema).

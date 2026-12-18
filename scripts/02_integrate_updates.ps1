@@ -1041,6 +1041,53 @@ try {
     }
 
     # ------------------------------------------------------------------
+    # Paso 0 (langpack-2026-12-18): paquete de idioma oficial ANTES de las
+    # actualizaciones, para que SSU/rollup/hotfixes instalen tambien sus
+    # recursos en ese idioma. Solo Ultimate/Enterprise (licencia de Microsoft).
+    # ------------------------------------------------------------------
+    $languagePackInfo = $null
+    $lpLang = [string](Get-ObjectPropertyValue -Object $buildConfig -Name 'languagePack' -Default '')
+    if (-not [string]::IsNullOrWhiteSpace($lpLang)) {
+        Write-Log ('PASO 0 - Paquete de idioma ' + $lpLang + ' en install.wim:1 (antes de las actualizaciones).') 'STEP'
+        $edRes = Invoke-DismSafe -Arguments @('/English', ('/Image:' + $mountInstall), '/Get-CurrentEdition') -MaxAttempts 2
+        $edLine = @($edRes.Output | Where-Object { [string]$_ -match '(?i)Current Edition\s*:' }) | Select-Object -First 1
+        $edition = ''
+        if ($edLine) { $edition = (([string]$edLine) -split ':', 2)[1].Trim() }
+        if (@('Ultimate', 'Enterprise', 'UltimateN', 'EnterpriseN') -notcontains $edition) {
+            throw ('languagePack=' + $lpLang + ' solo esta licenciado por Microsoft para Windows 7 Ultimate/Enterprise; la imagen montada es "' + $edition + '". Cambie targetEdition/sourceIso o quite languagePack.')
+        }
+        $lpCab = Join-Path $revivalRoot ('sources\langpacks\' + $lpLang + '\lp.cab')
+        if (-not (Test-Path -LiteralPath $lpCab -PathType Leaf)) { throw ('Falta el paquete de idioma: ' + $lpCab + ' (extraiga lp.cab del KB2483139 oficial).') }
+        $lpSig = Get-AuthenticodeSignature -FilePath $lpCab
+        if ($lpSig.Status -ne 'Valid' -or [string]$lpSig.SignerCertificate.Subject -notmatch 'Microsoft Corporation') { throw ('lp.cab no tiene firma valida de Microsoft: ' + $lpSig.Status) }
+        $null = Invoke-AddOfflinePackage -ImagePath $mountInstall -ImageLabel 'install.wim:1' -CabPath $lpCab -Kb ('LP-' + $lpLang)
+        $inputLocale = [string](Get-ObjectPropertyValue -Object $buildConfig -Name 'inputLocale' -Default '')
+        $intlArgs = New-Object System.Collections.ArrayList
+        [void]$intlArgs.Add([string[]]@('/English', ('/Image:' + $mountInstall), ('/Set-AllIntl:' + $lpLang)))
+        if ($inputLocale) { [void]$intlArgs.Add([string[]]@('/English', ('/Image:' + $mountInstall), ('/Set-InputLocale:' + $inputLocale))) }
+        foreach ($ia in $intlArgs) {
+            $ir = Invoke-DismSafe -Arguments $ia -MaxAttempts 2
+            if (-not $ir.Success) { throw ('DISM fallo al fijar el idioma (' + ($ia -join ' ') + '): codigo ' + $ir.ExitCode) }
+        }
+        # Unattend: el OOBE pasa a lpLang; WinPE (boot.wim, sin ese idioma) se queda como estaba.
+        $unattendPath = Join-Path $workRoot 'autounattend.xml'
+        $unattendPatched = $false
+        if (Test-Path -LiteralPath $unattendPath -PathType Leaf) {
+            $ux = New-Object System.Xml.XmlDocument
+            $ux.PreserveWhitespace = $true
+            $ux.Load($unattendPath)
+            $uns = New-Object System.Xml.XmlNamespaceManager($ux.NameTable)
+            $uns.AddNamespace('u', 'urn:schemas-microsoft-com:unattend')
+            foreach ($tag in @('UILanguage', 'SystemLocale', 'UserLocale')) {
+                foreach ($n in @($ux.SelectNodes("//u:settings[@pass='oobeSystem']/u:component[@name='Microsoft-Windows-International-Core']/u:$tag", $uns))) { $n.InnerText = $lpLang; $unattendPatched = $true }
+            }
+            $ux.Save($unattendPath)
+        }
+        $languagePackInfo = [ordered]@{ language = $lpLang; edition = $edition; cab = (Get-PathRelativeToRoot -RootFull $revivalRoot -FullPath $lpCab); sha256 = (Get-RevivalFileHash -Path $lpCab -Algorithm SHA256); allIntl = $lpLang; inputLocale = $inputLocale; unattendOobePatched = $unattendPatched; appliedAt = Get-RevivalUtcTimestamp }
+        Write-Log ('Paquete de idioma ' + $lpLang + ' integrado en ' + $edition + '; idioma predeterminado ' + $lpLang + '; OOBE del unattend en ' + $lpLang + ' = ' + $unattendPatched + '.') 'OK'
+    }
+
+    # ------------------------------------------------------------------
     # Paso 1 y 2: prerrequisitos base en orden estricto.
     # ------------------------------------------------------------------
     Write-Log 'PASO 1-2 - Aplicando KB4490628 (SSU) y KB4474419 (SHA-2) en boot.wim:1 y boot.wim:2, y cadena base en install.wim:1.' 'STEP'
@@ -1460,6 +1507,7 @@ try {
     Set-ObjectJsonProperty -Object $state -Name 'simplix' -Value $simplixPublic
     Set-ObjectJsonProperty -Object $state -Name 'warnings' -Value $warningsArray
     Set-ObjectJsonProperty -Object $state -Name 'updatesComplete' -Value ([bool]$updatesComplete)
+    if ($null -ne $languagePackInfo) { Set-ObjectJsonProperty -Object $state -Name 'languagePack' -Value $languagePackInfo } # langpack-2026-12-18
     Set-ObjectJsonProperty -Object $state -Name 'updatesIntegratedAt' -Value (Get-RevivalUtcTimestamp)
     Set-ObjectJsonProperty -Object $state -Name 'updatesSummary' -Value ([ordered]@{
         complete = [bool]$updatesComplete

@@ -180,7 +180,11 @@ try {
     $feat = [System.IO.File]::ReadAllText((Join-Path $root 'config\features.remove.json')) | ConvertFrom-Json
     $tele = [System.IO.File]::ReadAllText((Join-Path $root 'config\telemetry.blocklist.json')) | ConvertFrom-Json
     $apps = [System.IO.File]::ReadAllText((Join-Path $root 'config\compatible_apps.json')) | ConvertFrom-Json
-    Add-CheckResult -Group 'contrato' -Name 'Arquitectura amd64 y objetivo Professional' -Passed ($cfg.architecture -eq 'amd64' -and $cfg.targetEdition -eq 'Windows 7 PROFESSIONAL') -Detail 'architecture=' + $cfg.architecture
+    # edicion-2026-12-18: Ultimate con paquete de idioma (decisión del responsable); un languagePack exige Ultimate/Enterprise (licencia de Microsoft).
+    $edOk = @('Windows 7 PROFESSIONAL', 'Windows 7 ULTIMATE', 'Windows 7 ENTERPRISE') -contains [string]$cfg.targetEdition
+    $lpProp = $cfg.PSObject.Properties['languagePack']
+    if ($null -ne $lpProp -and -not [string]::IsNullOrWhiteSpace([string]$lpProp.Value)) { $edOk = $edOk -and ([string]$cfg.targetEdition -match '(?i)ULTIMATE|ENTERPRISE') }
+    Add-CheckResult -Group 'contrato' -Name 'Arquitectura amd64 y edicion objetivo valida (languagePack solo Ultimate/Enterprise)' -Passed ($cfg.architecture -eq 'amd64' -and $edOk) -Detail ('architecture=' + $cfg.architecture + '; targetEdition=' + $cfg.targetEdition)
     Add-CheckResult -Group 'contrato' -Name 'Limite FAT32 configurado <= 3800 MB y split automatico' -Passed ($cfg.maxWimSizeMB -le 3800 -and $cfg.autoSplitWimIfNeeded -eq $true) -Detail ('maxWimSizeMB=' + $cfg.maxWimSizeMB)
     Add-CheckResult -Group 'contrato' -Name 'Perfil seleccionado existe y wuauserv=4 en ambos perfiles' -Passed (($svc.profiles.PSObject.Properties.Name -contains $cfg.profile) -and ($svc.profiles.'UltraLight-2GB'.wuauserv -eq 4) -and ($svc.profiles.'Balanced-4GB'.wuauserv -eq 4)) -Detail ('profile=' + $cfg.profile)
     $protectedCore = @('Printing-Foundation-Features', 'NetFx3', 'MMCSS', 'Audiosrv', 'WMI', 'Task Scheduler', 'MpsSvc', 'Cryptographic Services', 'DHCP', 'DNS Client', 'Plug and Play')

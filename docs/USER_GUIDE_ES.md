@@ -14,7 +14,7 @@ Reúne:
 - Una memoria USB de al menos 8 GB (se recomienda 16 GB).
 - El paquete `Win7_x64_Revival_ModPack` (carpeta o ZIP) en otra carpeta de la misma USB o en otro medio.
 - Una copia de seguridad verificada de los datos del equipo. Instalar o reparticionar un sistema puede borrarlos de forma irreversible.
-- Una licencia válida. No hay cracks, activadores ni claves incluidas. La instalación no pide clave; después activa Windows con la clave de tu equipo (etiqueta del fabricante) o tu propia licencia desde *Propiedades del sistema* o ejecutando `slui 3`. Los equipos con licencia OEM en el firmware (SLIC) pueden activarse solos con la edición correspondiente. La activación telefónica de Microsoft ya no es fiable; usa la activación por Internet.
+- Una licencia válida de **Windows 7 Ultimate**. Win7 Revival se construye como **Windows 7 Ultimate SP1 x64 en español** (Microsoft solo licencia el paquete de idioma español para Ultimate y Enterprise). No hay cracks, activadores ni claves incluidas. La instalación no pide clave; después activa con tu clave de Ultimate desde *Propiedades del sistema* o ejecutando `slui 3`. **Las claves de Home o Professional (por ejemplo, la etiqueta de muchas laptops) no activan Ultimate.** La activación telefónica de Microsoft ya no es fiable; usa la activación por Internet.
 
 Verifica la integridad en PowerShell:
 
