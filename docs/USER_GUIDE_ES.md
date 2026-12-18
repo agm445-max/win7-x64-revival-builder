@@ -68,6 +68,17 @@ Windows 7 no arranca con Secure Boot activo. En equipos UEFI modernos entra en e
 
 Este método no lo automatiza el proyecto y depende de una herramienta de terceros; úsalo solo si el instalador normal falla.
 
+## 4c. Equipos UEFI sin modo Legacy/CSM (CSMWrap) — alternativa a UefiSeven
+
+Si el equipo es "solo UEFI" (no tiene CSM/Legacy) y Windows 7 se queda en el logo aun con UefiSeven, prueba **CSMWrap** (código abierto, licencia LGPL-2.1): añade un modo BIOS al firmware para que Windows 7 arranque como en un equipo antiguo.
+
+1. Crea la USB con Rufus en modo **MBR + BIOS (o UEFI-CSM)**, sistema de archivos **FAT32**.
+2. En la USB crea la carpeta `EFI\BOOT\` y copia ahí `payloads\apps\csmwrap\csmwrapx64.efi` del ModPack con el nombre **`BOOTX64.EFI`** (reemplaza el que haya).
+3. Arranca la USB en modo UEFI con Secure Boot desactivado: CSMWrap carga y continúa el arranque en modo BIOS.
+4. Instala como en modo BIOS (disco MBR).
+
+Funciona en muchos equipos pero no en todos; si falla, usa el modo de instalación avanzada (4b).
+
 ## 5. Aplicar Win7_x64_Revival_ModPack
 
 El ModPack es independiente de la ISO. Al construirlo con todos los insumos lleva los instaladores en `payloads\apps`, SDIO en `payloads\SDIO`, la carpeta `Drivers\` y el instalador de drivers de un clic `Instalar-Drivers.cmd`. Si falta algún instalador, el ModPack lo avisa y continúa con el resto; nunca simula una instalación.
@@ -106,7 +117,8 @@ Los botones que requieren cambios del sistema pueden pedir UAC. Si un requisito 
 
 ## 7. Después de instalar
 
-- Conecta la red y comprueba que Internet funciona. El servicio Windows Update permanece deshabilitado por diseño: no lo reactives esperando parches oficiales, porque Windows 7 está fuera de soporte. La imagen ya trae integrado el último paquete acumulado público de Microsoft (enero 2020). Para vulnerabilidades posteriores existe **0patch** (servicio de terceros; la versión completa es de pago por equipo).
+- Conecta la red y comprueba que Internet funciona. El servicio Windows Update permanece deshabilitado por diseño: no lo reactives esperando parches oficiales, porque Windows 7 está fuera de soporte. La imagen ya trae integrado el último paquete acumulado público de Microsoft (enero 2020). Para vulnerabilidades posteriores existe **0patch** (servicio de terceros; la versión completa es de pago por equipo). El ModPack trae su instalador oficial firmado y deja un lanzador guiado en `C:\RevivalTools\Security`; no se instala solo. Nota: 0patch pide para Windows 7 las actualizaciones de enero 2020 (ya integradas) e Internet Explorer 11 para los parches de IE; como esta imagen retira Internet Explorer, esos parches de IE no aplican.
+- **Red al terminar la instalación:** la ISO ya trae drivers oficiales firmados de red Intel (I217/I218, I219, I210/I211) y Realtek (8111/8168), así que la mayoría de equipos con cable tienen internet desde el primer inicio.
 - Internet Explorer viene retirado: usa Supermium (incluido en el ModPack).
 - Comprueba antivirus/EDR y los servicios que necesitas. El perfil `UltraLight-2GB` desactiva Aero; `Balanced-4GB` lo conserva. Si un programa antiguo necesita SMBv1, impresoras de red antiguas o compartir archivos, valora el riesgo antes de revertir el hardening.
 - Ejecuta como Administrador `Verify-Build.ps1` si deseas un diagnóstico de la instalación. Escribe `C:\RevivalQA\qa_guest.json` con checks verdaderos, falsos o `null` (no medido).

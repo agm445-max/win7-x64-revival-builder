@@ -2116,6 +2116,181 @@
                          "required":  false,
                          "category":  "source:apps",
                          "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\0patchInstaller_22.11.11.10550.msi",
+                         "sha256":  "856c1446329a8c70b72881a8e853352edcbb06e3c32c57b0e4694be36890bf86",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\csmwrap\\csmwrapx64.efi",
+                         "sha256":  "96fdb387e177c6340287b7e07713dc09bf1f965dd404311eafd9c6eb99a02745",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\E1R62x64.CAT",
+                         "sha256":  "093c818039165595f81a8a6a114310024d03da9473c7bea0ffeb130538a464cd",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\e1r62x64.inf",
+                         "sha256":  "9a7e5cc3a6a011f33e23b100d1bcd740f4c74bb5a64c64755f237cfdb7069ebc",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\e1r62x64.sys",
+                         "sha256":  "a9aa3e275d456dada8aa1bdcca0c5d3f73c92d86a257e8a056df5233ed789d35",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\e1rmsg.dll",
+                         "sha256":  "9231ca7d4a113da10302b9915c4120918dd63d6716dca79f3f4f10c43512f073",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\NicCo36.dll",
+                         "sha256":  "56954c185a7d8ccd391c08fa998b59b13765688cd53bbcfc56e4fe2079b5e4bb",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i210-i211-12.13.27.0\\NicInE1R.dll",
+                         "sha256":  "43dcfd1f2a0ac6c84ad9632c2cec9eb5d7f3aa179953f753a82e099019fc18e1",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\E1D62x64.CAT",
+                         "sha256":  "035032c9f1d102ca50c036818de75863bf416ddea20b6df36dd7e1bfde2103ab",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\E1D62x64.INF",
+                         "sha256":  "0fa8d5522706938feb144cdf40c47ece73e03e88544d1b7ec06ca01b1a6a5bef",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\e1d62x64.sys",
+                         "sha256":  "b5ac6d62ceb5176cd9f20cf3b20f43564b57fe1704d373bba391c069af458500",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\e1dmsg.dll",
+                         "sha256":  "7f1bd5a3998136baffea20d0d2e45f9c14a6cc7809be7956a93f17636646fd4a",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\nicco4.dll",
+                         "sha256":  "c0109b670b60721665d62c9677b6a816009e7421c341b31de7b2b76e357694b6",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i217-i218-12.13.17.7\\NicInstD.dll",
+                         "sha256":  "dfb033c837dddb2cf553ddbf9fb44bbfe6c6cf9e85621c249ae9465c8b63b292",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\e1d62x64.cat",
+                         "sha256":  "1a609f37a6c6d30b8ae33833ca24a215df4e0350a702d289689ac8dfe309211f",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\e1d62x64.inf",
+                         "sha256":  "98e562007238c8af5c83c9338363c92abede07d833993d4d3efeb4edccdec734",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\e1d62x64.sys",
+                         "sha256":  "bf75ecc6b7ddff69007696388d61908fa12356aa161fca1ca74d1edb5f1fa2bf",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\e1dmsg.dll",
+                         "sha256":  "48d2dcec3cc013a537ab658c6c37b75845df7993e2e1328b31f8642bf5864b00",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\nicco4.dll",
+                         "sha256":  "d727bccec24473a232bdead0a75847d09b55e0baf85c17bda6a0b57552b32251",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\intel-i219-12.17.8.7\\NicInstD.dll",
+                         "sha256":  "b90d064c71df47874999f175be7666a074248c4cb68eb3b651d64b8ac81e6dd6",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\realtek-8111-7.114\\rt64win7.cat",
+                         "sha256":  "41c987ee550b47c97bd76846191e5b4fc0e08d29c28f30dfacf35da4a30eaa42",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\realtek-8111-7.114\\rt64win7.inf",
+                         "sha256":  "0164d95a7248c633bac8ba0779712a2170ca22f57d746706ddc9b174250d7e4c",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\realtek-8111-7.114\\rt64win7.sys",
+                         "sha256":  "086b90c2d7ad3cd1eab780176212156dae9fc2fdac3be1bf1d048d0e245bec8a",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\realtek-8111-7.114\\RtNicprop64.DLL",
+                         "sha256":  "56dd82f1acdd98e900e2c3e7585d18cdb1316da85f743186719461166e7bd0f4",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\lan\\realtek-8111-7.114\\RTNUninst64.dll",
+                         "sha256":  "f69bc8b8708423a86c68e86ddb242d344470cb0e6173212a4633eb6d00e58066",
+                         "required":  false,
+                         "category":  "driver:lan",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
                      }
                  ],
     "pendingVerification":  [
@@ -2124,5 +2299,5 @@
                                 "Drivers x64 firmados o backports comunitarios revisados",
                                 "UefiSeven y binarios de aplicaciones del ModPack"
                             ],
-    "generatedAt":  "2026-12-18T18:35:27Z"
+    "generatedAt":  "2026-12-18T18:59:49Z"
 }
