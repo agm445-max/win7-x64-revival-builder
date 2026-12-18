@@ -1049,10 +1049,14 @@ try {
     $lpLang = [string](Get-ObjectPropertyValue -Object $buildConfig -Name 'languagePack' -Default '')
     if (-not [string]::IsNullOrWhiteSpace($lpLang)) {
         Write-Log ('PASO 0 - Paquete de idioma ' + $lpLang + ' en install.wim:1 (antes de las actualizaciones).') 'STEP'
-        $edRes = Invoke-DismSafe -Arguments @('/English', ('/Image:' + $mountInstall), '/Get-CurrentEdition') -MaxAttempts 2
-        $edLine = @($edRes.Output | Where-Object { [string]$_ -match '(?i)Current Edition\s*:' }) | Select-Object -First 1
-        $edition = ''
-        if ($edLine) { $edition = (([string]$edLine) -split ':', 2)[1].Trim() }
+        # Edicion: primero la que registro la Fase 1 (metadatos del WIM exportado); si falta, DISM /Get-CurrentEdition.
+        $edition = [string](Get-ObjectPropertyValue -Object $state -Name 'editionId' -Default '')
+        if ([string]::IsNullOrWhiteSpace($edition)) {
+            $edRes = Invoke-DismSafe -Arguments @('/English', ('/Image:' + $mountInstall), '/Get-CurrentEdition') -MaxAttempts 2
+            $edLine = @($edRes.Output | Where-Object { [string]$_ -match '(?i)current edition(\s+is)?\s*:' }) | Select-Object -First 1
+            if ($edLine) { $edition = (([string]$edLine) -split ':', 2)[1].Trim() }
+        }
+        $edition = $edition.Trim()
         if (@('Ultimate', 'Enterprise', 'UltimateN', 'EnterpriseN') -notcontains $edition) {
             throw ('languagePack=' + $lpLang + ' solo esta licenciado por Microsoft para Windows 7 Ultimate/Enterprise; la imagen montada es "' + $edition + '". Cambie targetEdition/sourceIso o quite languagePack.')
         }
