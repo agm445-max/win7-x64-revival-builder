@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "description": "Paquetes de telemetría, GWX y notificación de fin de soporte que no deben quedar instalados en la imagen congelada. La comprobación se realiza por nombre del paquete y por KB en el manifiesto.",
+  "packages": [
+    { "kb": "KB2952664", "motivo": "Actualización de compatibilidad para actualizar Windows 7; incluye telemetría." },
+    { "kb": "KB3068708", "motivo": "Actualización de Customer Experience Improvement Program (CEIP) y telemetría." },
+    { "kb": "KB3075249", "motivo": "Agrega puntos de telemetría a los consentimientos de elevation." },
+    { "kb": "KB3080149", "motivo": "Actualización de CEIP y telemetría para clientes de actualización." },
+    { "kb": "KB3035583", "motivo": "Aplicación Obtener Windows 10 (GWX)." },
+    { "kb": "KB2976978", "motivo": "Actualización de compatibilidad Windows Customer Experience." },
+    { "kb": "KB3150513", "motivo": "Actualización de configuración de compatibilidad y telemetría." },
+    { "kb": "KB4493132", "motivo": "Notificación de fin de soporte de Windows 7." },
+    { "kb": "KB4524752", "motivo": "Notificación adicional de fin de soporte de Windows 7." }
+  ]
+}

@@ -1,0 +1,47 @@
+# Win7-x64-Revival-Builder — solo se publica el código y la documentación.
+# Nada de Microsoft ni de terceros (ISO, WIM, KB, drivers, instaladores) se redistribuye.
+
+# Insumos que cada usuario descarga por su cuenta (ver docs y README)
+sources/iso/*
+sources/updates/*
+sources/drivers/*
+sources/apps/*
+sources/uefi/*
+!sources/**/README*
+!sources/**/.gitkeep
+!sources/**/LEEME*
+
+# Certificados raíz descargados
+core_postinstall/certs/*
+!core_postinstall/certs/LEEME.txt
+
+# Temporales, montajes, artefactos y registros (contienen rutas y datos del equipo)
+work/
+output/
+logs/
+
+# Payloads del ModPack (binarios de terceros)
+modpack/payloads/*
+!modpack/payloads/README.md
+
+# Imágenes y binarios grandes en cualquier lugar
+*.iso
+*.wim
+*.swm
+*.esd
+*.msu
+*.cab
+*.msi
+*.exe
+*.7z
+*.zip
+
+# Sistema
+Thumbs.db
+desktop.ini
+
+# Bitácoras internas de trabajo (rutas, nombres y la ISO de origen): solo en el equipo de desarrollo
+PROGRESS.md
+HANDOFF_AUDITORIA_*.md
+docs/PROXIMOS_PASOS_AGENTE.md
+docs/SOURCE_ISO_AUDIT.md

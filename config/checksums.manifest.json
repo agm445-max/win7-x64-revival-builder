@@ -1,0 +1,2128 @@
+{
+    "schemaVersion":  1,
+    "algorithm":  "SHA256",
+    "description":  "Hashes SHA-256 esperados de insumos externos. Solo se incluyen valores calculados o verificados; nunca se inventan hashes. Los paquetes se añaden con scripts/00_research_and_catalog.ps1 -UpdateChecksumManifest o manualmente tras verificar su procedencia.",
+    "packages":  [
+                     {
+                         "path":  "sources\\apps\\7z2606-x64.msi",
+                         "sha256":  "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\directx_Jun2010_redist.exe",
+                         "sha256":  "053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\KexSetup_Release_1_2_3_2466.exe",
+                         "sha256":  "e8fa07f6919f48bd3c381dedcbd54dabc147c824522f1ac2a8fc60366f43f535",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\LAVFilters-0.83-Installer.exe",
+                         "sha256":  "d45061b7a722054b064e0d592e0a195d54a9c3ec826a46a9432415d751a3bd43",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\mesa3d-26.3.2-release-msvc.7z",
+                         "sha256":  "c84f03ab5732298821e9d72c9d459f5301a1f1a98ce9a195f0e5fabfc8056d08",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\MPC-HC.2.8.7.x64.zip",
+                         "sha256":  "4b4cc555caefa144e051f0f2a76bad4e54175c522354fcba62834536fc33dbcb",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\NDP48-x86-x64-AllOS-ENU.exe",
+                         "sha256":  "0a3a390c47e639d0f7fc65b21195fee6b7f65b066f80f70c60fab191d14b7e40",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\ndp48-x86-x64-allos-esn.exe",
+                         "sha256":  "b1255da8a9159e9b224057b8eaba85edfdc79fdd87412ca70dc2df8ecea1e2fd",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\simplewall-3.8.7-bin.7z",
+                         "sha256":  "9f5bd16936decf1ace052a0120452cdeef004d5f6563f99bef180e7ae874e2a3",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\simplewall-3.8.7-setup.exe",
+                         "sha256":  "1864b3e2830c5ffadefb01a25d0aedba36a9acbdb8f257a722718b0b1d1aa144",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\SumatraPDF-3.6.1-64.zip",
+                         "sha256":  "98b33a518d42986856d225064b0cd2d3643ecf78cbf84ab873d26cc51877a544",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\supermium_150_64_nonsetup.zip",
+                         "sha256":  "eda0b94e18de4f54449b524016d0800dbc00919088f06b9089dd95cb1e1c76ac",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\uBlock0_1.77.4.chromium.zip",
+                         "sha256":  "fe5c6ed9c6edfaf0dce1cff875b2629f647be40b8ac571c1a5f8fece8d22e5c4",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\VisualCppRedist_AIO_x86_x64.exe",
+                         "sha256":  "1990ebb978d80b7a2abdd76fa6562f5969e39b775dc4a846ca9398a354d27b6b",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\Win7AndW2K8R2-KB3191566-x64.msu",
+                         "sha256":  "c51abfc65dff5f6858c0b9f6420caa0c166df7a6d8b484f8a3c68ea99f0032b0",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\autorun.inf",
+                         "sha256":  "25124b83cbc02e204475718042dee3dded968b6478e2c9718070d52a421ce1e5",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\del_old_driverpacks.bat",
+                         "sha256":  "d16daefaa25f1debed61b3f5f9f12d46bbab76e974d7e991fdb616a3b61bd682",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\docs\\changelog.txt",
+                         "sha256":  "df73947e5a3e17c1774e18a52e777bf707dfd1cfa60c669cc39034c171926987",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\docs\\SDIO Reference Manual.pdf",
+                         "sha256":  "9c9e53ffdc05f5219cc74a52b1963a025de4a5c2a248ff7812459a583837dbc9",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\autoupdate.bat",
+                         "sha256":  "3a5edfaa2cdaacb452d7f09ec7d3bd9a374d335a46173f8e0d2d678fb63fb245",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\example-script.txt",
+                         "sha256":  "8058fc52bad006660b070dccb102994b97d4c62abfbe8af9135b9a2fc14693ba",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\install.txt",
+                         "sha256":  "389e6c0f535341ea56922773b4adbb481fe9d1c4dffec0877e18f5b9dc8ec237",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\mahalo-test.txt",
+                         "sha256":  "f82a508192820ee55ea0005e6d6f41ae9e0c12fa303e80f85e74b1ad752e8702",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\oakslabs-test.txt",
+                         "sha256":  "4cb226cf93d706345198f2e6da486509066a4229a44f6a4ffa68036cbe0302ba",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\prep_unpacked.bat",
+                         "sha256":  "671c3b573a7a0a617e5a1156ec2c6496846a3a256b64a5ad1ce92fd179904954",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\process_update.bat",
+                         "sha256":  "d48f1261afcd929bcfb7557bb5ef00c4d80509091c107298416c8faa320a2d98",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\remote.bat",
+                         "sha256":  "c6de4403113e0586cba59fdfc2cb20c68f2c690636692d03c9a4cce09ca61287",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\scripts\\scan_driver_packs.bat",
+                         "sha256":  "7c78826b30c054d407037d41368a40fabef133f1c83348290f0d756e05141e16",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIO_auto.bat",
+                         "sha256":  "4db7e2a32b85f2a21ce95778b627d1454f6875ae3bf8aab90b917fab362d15d4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIO_R894.exe",
+                         "sha256":  "8d43d27cda48bc575777f76f3a07d1b030ea97a39a5bbb7496afc141c2ca25e8",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIO_x64_R894.exe",
+                         "sha256":  "500a6f32b01330165d49e2e8e228f949e785fe47f38e3194e68eb04e01b48916",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIO-XP_R894.exe",
+                         "sha256":  "bbe978d993a602b5c17d60979e3db8762b2178387e3c4cc49774a3cae82ef69c",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIO-XP_x64_R894.exe",
+                         "sha256":  "dfbcd52041516c2f65b5413a004f5bd0d440e51deb140047e57a7244c77c80ad",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\SDIOTranslationTool.exe",
+                         "sha256":  "f6c19f85700cc16e65b03a699277a969e00ca4a68559f298c5fece9b7270dc2a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\arabic.txt",
+                         "sha256":  "a482cbeb1b9a29b1e054550e5f8b8c5621af380de2b4692f70595e4510a2c5d2",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\armenian.txt",
+                         "sha256":  "e8f5e964c8685145ca212d2c98138a274c806e1235e63b33b3ed8e1fa2795f66",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\azerbaijan.txt",
+                         "sha256":  "dacf1a46532caed2a0034d4cf65cd702f87d7dd4450df2ddba98435d223b7309",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\belarusian.txt",
+                         "sha256":  "972321f3e944923f9a7b41072dffd762639ec2a175608572197d5d352bf3b86d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\brazilian.txt",
+                         "sha256":  "b9f2089c757fc7292f32a5d29c5d4f58f5ee202b6f8315c2947eb2e91ef41616",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\bulgarian.txt",
+                         "sha256":  "2918a0eaeeb89d5ae49f98a08729e29a396fb4298a7c7436d08cd919a32ee370",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\catalan.txt",
+                         "sha256":  "de1533a6d7c27e78b3791d8f2d8c61be4f1b9fa8dc19f779f9d261a149c4f5c7",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\chinese_cn.txt",
+                         "sha256":  "8dc7d23601c18d833de7e7f6c0a76af76fb1ffa512be1118f7b98f42b1cdb46e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\chinese_tw.txt",
+                         "sha256":  "1d39f56cf94387b5dde486789ee599076aebe84ae93a621842df6e7ec9438c3d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\croatian.txt",
+                         "sha256":  "46542561347021159dd2b80b06c797c03ccd8ea2329e4accada0b6ca7d459b1a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\czech.txt",
+                         "sha256":  "0838a688fe2d66d0e521105a6fea15556db15f9ff0ae7add09b81664f72fec6b",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\danish.txt",
+                         "sha256":  "870f8dc34c27e4e6c7bddb8c187e7fae63f405ec1c70fcb5ac51cc2da0203be8",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\dutch.txt",
+                         "sha256":  "0589f5fec73afa94b73ffeefb0270040b6ee90daf313630ac2dd681b3878a1a1",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\english.txt",
+                         "sha256":  "384602c963b270cbb79265b4068aa798c70c848e75f66139ebf3747c4d3d99b0",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\estonian.txt",
+                         "sha256":  "bb104878af1f98587c92e5641584a42493533202c24fc11975bee916caf0c708",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\farsi.txt",
+                         "sha256":  "aa8269c4fe548686e2029ff12b53e158b93e5ab496df0dae7ef8435c87ac9e66",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\french.txt",
+                         "sha256":  "5d8e69bd206e0c6b959cb95595a0b52a14b2735baf17422194bcb2cd9f78a35c",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\georgian.txt",
+                         "sha256":  "23204cfdffe90d4a69734c2cf40ce9e42b3afae67a533a0424376f2402e83e9e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\german.txt",
+                         "sha256":  "9d3c54e8385b126793e9835f35b47e9f8b1e6874ac45b0cf4ad8fc5845d45d15",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\greek.txt",
+                         "sha256":  "8973924d97417889ffc7a4acf4e822a42674787ed916167d074d4884cc448c21",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\hebrew.txt",
+                         "sha256":  "874008393c6134b412a749d70e1324e9f77da6d7c6e36625156d5da667758757",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\hungarian.txt",
+                         "sha256":  "763082537b5124d1060604582f2f2403b2a83c0ef936dcbcfb35e685253080f3",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\indonesian.txt",
+                         "sha256":  "c911b7e9efa1500bdab2af8e7e830940e2ebbc09a6ddb98429b8072461714dba",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\italian.txt",
+                         "sha256":  "01ab26e41469c648690bbf8dffbf1603afdb0b47edbf0ef71a70ae810b95aa67",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\japanese.txt",
+                         "sha256":  "b13053c9acf0687cbaabca83c98766b29ee1a3fe2f6bab985745012a675dbb14",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\korean.txt",
+                         "sha256":  "fb2aee59797e221822176c3933ae011169b3c0472314c530eedfc5238fefc68c",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\latvian.txt",
+                         "sha256":  "69adc8877d3b1916c4b32821634ba0785c4247062b88a75c9c1ed38472d9099a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\lithuanian.txt",
+                         "sha256":  "ed9fa5b1276c4877709ba7af0fab157ec45204f9d7a28907141f11993189e127",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\norwegian.txt",
+                         "sha256":  "dd75657b387d6272b04110fbbfb0b81c2e1741b2129edc6992da834aa3bb6458",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\polish.txt",
+                         "sha256":  "3eaacb19c95ac406152c72079427da7e667f231cb8c500b02f8d716c1e370db3",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\portuguese.txt",
+                         "sha256":  "cde9146433ca5d024f1b2a0f96d3335f7c2df9d6f2e25da7ca936af024e5d8cf",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\romanian.txt",
+                         "sha256":  "b8bbc55778bb745709a9d0c888f36e14eb6d7fc00efd010c9862c93ce655ad18",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\russian.txt",
+                         "sha256":  "13f9197948941d054b816d98c8018ac08a62f06a21630cd9843ee9396e6ed37a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\serbian.txt",
+                         "sha256":  "ce0abe8e9cfea969714433eade0a66097e7e7ba392f9577fe6d65bd24cf63b42",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\slovenian.txt",
+                         "sha256":  "4e1332920f19a1d4cbd3760cc586a89c3ce686e1538e3f88f279fda24b1dd471",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\spanish.txt",
+                         "sha256":  "59ae145bccc772bed07f214ab076621ebae00e290f4d7ef4b1921809b67408d4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\swedish.txt",
+                         "sha256":  "a72f971629f2b7a1bc5b10ad782d5e13342f1ba46e77289226059a8b64329cc2",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\thai.txt",
+                         "sha256":  "f36f24074a04162f6955eea004cb148892b7743885b3dffa1f14faec719d56e4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\turkish.txt",
+                         "sha256":  "0af5271e44e77640eec93278a47bf7c745c9f373aaba9b7b605b4daf06c684d2",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\ukrainian.txt",
+                         "sha256":  "cafc2ae46705573a42bc5d6b1b2481078e9930bf8a99cdce54f5651e96576e2d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\langs\\vietnamese.txt",
+                         "sha256":  "a56cc7869da28c4ac514046ee18a43eac515a63b42ccde6d3c4b2914451c79a6",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\clean.txt",
+                         "sha256":  "c864a4dca9102134becd879751554b9d6816fb58d294187471184b8d75c1fd05",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\clean\\checked.webp",
+                         "sha256":  "6d5ffa52fe89d455f1a4addbdfff3aac427103d2a46af0c3b03f43e068c8c1ff",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\clean\\unchecked.webp",
+                         "sha256":  "b37b3b89f232c8c94d7dd4cf891d8252382f487d5907db967196cafdc37ff8cf",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax.txt",
+                         "sha256":  "fe0b365d9fe652d30f0103e66c2848504e8f0cc3f5314d5ad73cec6895cd223a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\checked_h.webp",
+                         "sha256":  "14ba18e2f66b085ccac7625527048f19f0057ba3659f33a97a75f13143560d0f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\checked.webp",
+                         "sha256":  "8598c1c7ef9ff7a6f4ba853a2dc484ee9dc2908d392a34070c86c8ad935dc602",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\down_h.webp",
+                         "sha256":  "84bcf6b3c68a2e970fbb85135c9637827a4ea6c4ac1aaff11c783062a6c53b17",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\down.webp",
+                         "sha256":  "25047f4a360c0fb8afe3a573b4bb3eb3a8370bffd9229278bc629cad0bade435",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\unchecked_h.webp",
+                         "sha256":  "3b904abc877d0bfe5f705b9f1f5e4723dbaed53c7166cd0425582f394193248f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\unchecked.webp",
+                         "sha256":  "5a7ec824e9233e75c0e1a66491ea527fe76e5b8ac2c76971a9e8d1971edabb96",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\coax\\up.webp",
+                         "sha256":  "1999e426070217599b8c7dec66684596c82ddd7dff75d5d2273aeb45795d1635",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark.txt",
+                         "sha256":  "12cb25c8e1b8dba903d6570debe22108fa31518c3c5479460acc49031b8ebce6",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\down_h.webp",
+                         "sha256":  "84bcf6b3c68a2e970fbb85135c9637827a4ea6c4ac1aaff11c783062a6c53b17",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\down.webp",
+                         "sha256":  "2f4b960095e221644e9f50c4c3935db5df4b6c6b08803bfb539c4551d2aac5d4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\thinblue_h.webp",
+                         "sha256":  "e73d52c4e2f1df426b10170366c30883a06660e52bc9f082e3ce184273ebed35",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\thinblue.webp",
+                         "sha256":  "a95d846a88dd4d61f7b79435fd6b78165bc11de7338e831406776dc6f277730b",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\thinblueglass_h.webp",
+                         "sha256":  "13e035b1b00de0b554f24a325252ee8560056e405267cc5fd3547abf9fdef145",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\thinblueglass.webp",
+                         "sha256":  "d836216eb06c256c088bd97c64eaefba244ee71f1ceff0b62d548669dd116334",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\up.webp",
+                         "sha256":  "1999e426070217599b8c7dec66684596c82ddd7dff75d5d2273aeb45795d1635",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\wideblueglass_h.webp",
+                         "sha256":  "24b109252ccfc3c76efa657fad8ef4fe02b21d301309ca7f05443def7424087b",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\dark\\wideblueglass.webp",
+                         "sha256":  "d20a844caac2cf8f8e2a23be3bfc9533c9f3fd223276c8b263e459756b9d8381",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass.txt",
+                         "sha256":  "11e0ab668b1aa0055c154f4bf9064647f672f29532d931e9661692a98bbd63fd",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\button_2.webp",
+                         "sha256":  "d3fe4c0690fa8ba00f4633e354b02c7ccb3370e828f9777cda157ed66e0487af",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\button_2d.webp",
+                         "sha256":  "0b5adb5195d56cbbbc3619c4a0d82ccfc2a336181c0771406911b594612658c4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\button_2s.webp",
+                         "sha256":  "3f3c3c1e2db5d663c4438ba3f63856f8af8a722aebc795aff1e84884929befd4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\button_h.webp",
+                         "sha256":  "42ff7ba177f63ccadd506c7d11e6c1e743fc663e69117f31be8f1d050f9de709",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\button.webp",
+                         "sha256":  "febfe9413ea84c9c5f241ff5408215b052e1f24344580d7f127480fa13d9d18d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\checked.webp",
+                         "sha256":  "4604952619aead207361878333ab8a70cf09e3529fb49c18cdb8080ce7454ece",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\main.webp",
+                         "sha256":  "979dccaf336c55b45b85a6d1b3ea377d180bc8c78928ccac4836f5f1f368ddc3",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\grass\\unchecked.webp",
+                         "sha256":  "4d05ac3faf430bb5eb241452a007f0d3f916610d12864967b91bb88f0de4adf4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue.txt",
+                         "sha256":  "968cc12c36c6f4937b5c2a9947db78eae1d9e13f15dd67296427949a1c7123a5",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\button_2.webp",
+                         "sha256":  "a47a2d3d15d08e6e9a357cf104a0ff77e359788bd1eb4c7ca839455eeed6b59f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\button_2d.webp",
+                         "sha256":  "62db98599076466b24ad3a0c0578a28a03847c8ddb24e8c47727a1859e668e9e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\button_2s.webp",
+                         "sha256":  "731d09a491c5612cd0150e70eb97ac59d2715f20f0f16e1733d9bc96fd925e2f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\button_h.webp",
+                         "sha256":  "418b773d444fc6847ec255c5b2868356e65f94d5e0f5c77352307ff66b732592",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\button.webp",
+                         "sha256":  "20dd354126c1c6612064c34df900c61202b9d794e5c9fa2c44de6e2bffeba783",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\checked.webp",
+                         "sha256":  "737690fb739aa54980e76a5e3a54e46d00191918587709198c3e7889d564cfa9",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\main.webp",
+                         "sha256":  "95d9c084696f4cd21d6b2e4d8dfaf066e8b35a011e9252060da75b096ebcb857",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\green_blue\\unchecked.webp",
+                         "sha256":  "ab22184f41d31e7f2740ecf833f005ebd43df374968e3d577716cd61062eae8f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird.txt",
+                         "sha256":  "c37ced9714026209b243264bd2fe0b55d068cc6b3cf4146a9af413c747d0ed3d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\button_2.webp",
+                         "sha256":  "d82d6ed684bec8adfd0b89fc36cc5b8aba0b8bbdfb980bffc4e8f18ed760f7e7",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\button_2d.webp",
+                         "sha256":  "4ee80bfd66d222bf24fbb5bab3788f0ad8f4d0f082cf3bbeef5da5dba5b61c48",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\button_2s.webp",
+                         "sha256":  "6ccf1045760503effcf847dbc4ed025aeca1cec04f5864f27ff1b8dc753729f6",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\button_h.webp",
+                         "sha256":  "8ec1b53ee79fe707e8998e57514dba184a2172514b55abda6ca22d6ba6410602",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\button.webp",
+                         "sha256":  "7b8a4e3ea05ab9830ca6051b0339d33efae3fb19c1df9096f1fec6bd705a953d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\checked.webp",
+                         "sha256":  "9736b53dfe5f9802ee1134b06be2cafdf20982711229bfa68c03d218429862f1",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\main.webp",
+                         "sha256":  "7d121ecfeccda16fe87bd4b99c196fcb0e8086bde9049e5300b2ca3a69d433b0",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\semi.webp",
+                         "sha256":  "947dcf32d3c122864e3c793cae3242c806e24001e5b6cb7ac19b935410aafe45",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_bird\\unchecked.webp",
+                         "sha256":  "1177fbc9484d5d542abf7570c09295da6ef5d29d94c8c48e8d7f95f9fa8e4527",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year.txt",
+                         "sha256":  "5ae3764f3c835dc913a07b737bb24d13836c7f6e6242c86cc1c6c19c0c5ade06",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\button_2.webp",
+                         "sha256":  "a47a2d3d15d08e6e9a357cf104a0ff77e359788bd1eb4c7ca839455eeed6b59f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\button_2d.webp",
+                         "sha256":  "62db98599076466b24ad3a0c0578a28a03847c8ddb24e8c47727a1859e668e9e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\button_2s.webp",
+                         "sha256":  "731d09a491c5612cd0150e70eb97ac59d2715f20f0f16e1733d9bc96fd925e2f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\button_h.webp",
+                         "sha256":  "418b773d444fc6847ec255c5b2868356e65f94d5e0f5c77352307ff66b732592",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\button.webp",
+                         "sha256":  "20dd354126c1c6612064c34df900c61202b9d794e5c9fa2c44de6e2bffeba783",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\checked.webp",
+                         "sha256":  "b83ba85fcebe352d14bb5ddec3c93b8c8ce3214e9032745a5da919f80a2b58bb",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\main.webp",
+                         "sha256":  "225fa5b2a86bfe3a97cf44cdfabb93e4be2f8137668ec0c8fc4a3c5fc4714f5e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\happy_new_year\\unchecked.webp",
+                         "sha256":  "e57305f6e33e3a493f925eb9635fe5fcf06b1308021795b01ce7a10fbf49b002",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\heavy_metal.txt",
+                         "sha256":  "fc069f6600493d136a962617afa7c78d49cfb8c62c793f008c0697d287c8027a",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\heavy_metal\\checked.webp",
+                         "sha256":  "6d5ffa52fe89d455f1a4addbdfff3aac427103d2a46af0c3b03f43e068c8c1ff",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\heavy_metal\\heavy_metal.webp",
+                         "sha256":  "1a2b9224238360001cb8b3f840dad9a8aab9116cca41886c2ffcab4c5c944fc1",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\heavy_metal\\main2.webp",
+                         "sha256":  "07f0d32a7fb69daa7ac99d059654001dc5a3aee886b1255bd4af4be89d3be7f2",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\heavy_metal\\unchecked.webp",
+                         "sha256":  "b37b3b89f232c8c94d7dd4cf891d8252382f487d5907db967196cafdc37ff8cf",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new.txt",
+                         "sha256":  "20acfb075f6549f939f72c921b68c8562a95395542cf24e020b864f7a76d45a5",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\button_2.webp",
+                         "sha256":  "d3fe4c0690fa8ba00f4633e354b02c7ccb3370e828f9777cda157ed66e0487af",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\button_2d.webp",
+                         "sha256":  "0b5adb5195d56cbbbc3619c4a0d82ccfc2a336181c0771406911b594612658c4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\button_2s.webp",
+                         "sha256":  "3f3c3c1e2db5d663c4438ba3f63856f8af8a722aebc795aff1e84884929befd4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\button_h.webp",
+                         "sha256":  "42ff7ba177f63ccadd506c7d11e6c1e743fc663e69117f31be8f1d050f9de709",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\button.webp",
+                         "sha256":  "febfe9413ea84c9c5f241ff5408215b052e1f24344580d7f127480fa13d9d18d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\checked.webp",
+                         "sha256":  "4604952619aead207361878333ab8a70cf09e3529fb49c18cdb8080ce7454ece",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\main2.webp",
+                         "sha256":  "6dc2760ca5219d41af562181bd2b061d29aa3c681fb8a080663c48d7b3e58708",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic_new\\unchecked.webp",
+                         "sha256":  "4d05ac3faf430bb5eb241452a007f0d3f916610d12864967b91bb88f0de4adf4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic.txt",
+                         "sha256":  "4ce04694793b565a5a671338457e45ea0e1ced11dfdaf911e62475275f71abd3",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic\\checked.webp",
+                         "sha256":  "6d5ffa52fe89d455f1a4addbdfff3aac427103d2a46af0c3b03f43e068c8c1ff",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metallic\\unchecked.webp",
+                         "sha256":  "b37b3b89f232c8c94d7dd4cf891d8252382f487d5907db967196cafdc37ff8cf",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metro.txt",
+                         "sha256":  "133de1caeac55a819032eb737544c26c3122e9ea4456f325d6dca9b0591b851d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metro\\checked.webp",
+                         "sha256":  "6d5ffa52fe89d455f1a4addbdfff3aac427103d2a46af0c3b03f43e068c8c1ff",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\metro\\unchecked.webp",
+                         "sha256":  "b37b3b89f232c8c94d7dd4cf891d8252382f487d5907db967196cafdc37ff8cf",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree.txt",
+                         "sha256":  "bfdfa9f114ad428a5463dac27da7e1cde9aa95f9b38b4dcfbee2360da90f0207",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\button_2.webp",
+                         "sha256":  "65e1eb886bb551a5f1880363335e75809bde935fb1658f5df66881f8140ac6a2",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\button_2d.webp",
+                         "sha256":  "6c37226dd0e58739613ccd4f6e802d3c1fbfd136183c8baebd291f2a74a527dc",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\button_2s.webp",
+                         "sha256":  "c61a140c5bd70c07638a217dccef0265454bf6887f03d56dadf83f45399076b7",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\button_h.webp",
+                         "sha256":  "44736efe3f8b30b72eae834f7fc896dee80efac251d9a8974e6200762864eb20",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\button.webp",
+                         "sha256":  "289cf9e0b77a107ed4b87146804f8e80e92bd7bd42ea0f9b278f5ab3a77092d8",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\checked.webp",
+                         "sha256":  "b83ba85fcebe352d14bb5ddec3c93b8c8ce3214e9032745a5da919f80a2b58bb",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\main.webp",
+                         "sha256":  "051286778df8a531609b1bfd48893a340a2a104c28bfab7d056766ac5f58de3f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\new_tree\\unchecked.webp",
+                         "sha256":  "e57305f6e33e3a493f925eb9635fe5fcf06b1308021795b01ce7a10fbf49b002",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee.txt",
+                         "sha256":  "0d94c84833b60e6c68dacf6a936733df2c8437155a73787821ae5572d7b1d987",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\button_2.webp",
+                         "sha256":  "a47a2d3d15d08e6e9a357cf104a0ff77e359788bd1eb4c7ca839455eeed6b59f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\button_2d.webp",
+                         "sha256":  "62db98599076466b24ad3a0c0578a28a03847c8ddb24e8c47727a1859e668e9e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\button_2s.webp",
+                         "sha256":  "731d09a491c5612cd0150e70eb97ac59d2715f20f0f16e1733d9bc96fd925e2f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\button_h.webp",
+                         "sha256":  "418b773d444fc6847ec255c5b2868356e65f94d5e0f5c77352307ff66b732592",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\button.webp",
+                         "sha256":  "20dd354126c1c6612064c34df900c61202b9d794e5c9fa2c44de6e2bffeba783",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\checked.webp",
+                         "sha256":  "4604952619aead207361878333ab8a70cf09e3529fb49c18cdb8080ce7454ece",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\main.webp",
+                         "sha256":  "20b24ecdaa98f2b04ec5fbd871087dfa3ebdd34924e37c8de83d41fa7477e356",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\nordsee\\unchecked.webp",
+                         "sha256":  "4d05ac3faf430bb5eb241452a007f0d3f916610d12864967b91bb88f0de4adf4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware.txt",
+                         "sha256":  "beda075b9cdbf68b7abc62b87a4c114b8d73992aed3f0e8c3ee02b595fd35877",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\button_2.webp",
+                         "sha256":  "d82d6ed684bec8adfd0b89fc36cc5b8aba0b8bbdfb980bffc4e8f18ed760f7e7",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\button_2d.webp",
+                         "sha256":  "4ee80bfd66d222bf24fbb5bab3788f0ad8f4d0f082cf3bbeef5da5dba5b61c48",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\button_2s.webp",
+                         "sha256":  "6ccf1045760503effcf847dbc4ed025aeca1cec04f5864f27ff1b8dc753729f6",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\button_h.webp",
+                         "sha256":  "8ec1b53ee79fe707e8998e57514dba184a2172514b55abda6ca22d6ba6410602",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\button.webp",
+                         "sha256":  "7b8a4e3ea05ab9830ca6051b0339d33efae3fb19c1df9096f1fec6bd705a953d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\checked.webp",
+                         "sha256":  "9736b53dfe5f9802ee1134b06be2cafdf20982711229bfa68c03d218429862f1",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\main.webp",
+                         "sha256":  "1e918adcd149c52fabee862bd5b188ebf42052ea3d12af95abf071d81d4c319d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\semi.webp",
+                         "sha256":  "947dcf32d3c122864e3c793cae3242c806e24001e5b6cb7ac19b935410aafe45",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\old_ware\\unchecked.webp",
+                         "sha256":  "1177fbc9484d5d542abf7570c09295da6ef5d29d94c8c48e8d7f95f9fa8e4527",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds.txt",
+                         "sha256":  "6f0e39e8e86bcf242aa1da70f07253d7dba6086c7f2a683f2589c566dec9ec12",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\button_2.webp",
+                         "sha256":  "a47a2d3d15d08e6e9a357cf104a0ff77e359788bd1eb4c7ca839455eeed6b59f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\button_2d.webp",
+                         "sha256":  "62db98599076466b24ad3a0c0578a28a03847c8ddb24e8c47727a1859e668e9e",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\button_2s.webp",
+                         "sha256":  "731d09a491c5612cd0150e70eb97ac59d2715f20f0f16e1733d9bc96fd925e2f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\button_h.webp",
+                         "sha256":  "418b773d444fc6847ec255c5b2868356e65f94d5e0f5c77352307ff66b732592",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\button.webp",
+                         "sha256":  "20dd354126c1c6612064c34df900c61202b9d794e5c9fa2c44de6e2bffeba783",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\checked.webp",
+                         "sha256":  "737690fb739aa54980e76a5e3a54e46d00191918587709198c3e7889d564cfa9",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\main.webp",
+                         "sha256":  "eb254a79f07527654dde8a52af5e928a99b0d30a83e07f770edec111efd11c2b",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\sky_clouds\\unchecked.webp",
+                         "sha256":  "ab22184f41d31e7f2740ecf833f005ebd43df374968e3d577716cd61062eae8f",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter.txt",
+                         "sha256":  "1ca3b3061136f5ff1c1ac02c67d41254a8e35e12c70b2d3986b486d0c0182eec",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\button_2.webp",
+                         "sha256":  "d3fe4c0690fa8ba00f4633e354b02c7ccb3370e828f9777cda157ed66e0487af",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\button_2d.webp",
+                         "sha256":  "0b5adb5195d56cbbbc3619c4a0d82ccfc2a336181c0771406911b594612658c4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\button_2s.webp",
+                         "sha256":  "3f3c3c1e2db5d663c4438ba3f63856f8af8a722aebc795aff1e84884929befd4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\button_h.webp",
+                         "sha256":  "42ff7ba177f63ccadd506c7d11e6c1e743fc663e69117f31be8f1d050f9de709",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\button.webp",
+                         "sha256":  "febfe9413ea84c9c5f241ff5408215b052e1f24344580d7f127480fa13d9d18d",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\checked.webp",
+                         "sha256":  "4604952619aead207361878333ab8a70cf09e3529fb49c18cdb8080ce7454ece",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\semi.webp",
+                         "sha256":  "62bb9f30b54255891f66a85d1e8e5badeb656f270ae840b792610d1fa1629841",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\unchecked.webp",
+                         "sha256":  "4d05ac3faf430bb5eb241452a007f0d3f916610d12864967b91bb88f0de4adf4",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\sdio_packs\\tools\\SDIO\\themes\\winter\\winter.webp",
+                         "sha256":  "1dbe640471b541b2b5641dc0eb322cb8cdae09808c7e2f9e43039405495c4880",
+                         "required":  false,
+                         "category":  "driver:sdio_packs",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\uefi\\UefiSeven_1.30.zip",
+                         "sha256":  "893c21ea6400cae8376d556625971b319923f41afbb2f720302e6cb07da4e6da",
+                         "required":  false,
+                         "category":  "source:uefi",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\uefi\\bootx64.efi",
+                         "sha256":  "0a44a256cda725c22f1daadcf093fc4660b7214e6437968a4c8e119aed02a947",
+                         "required":  false,
+                         "category":  "source:uefi",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\uefi\\UefiSeven.ini",
+                         "sha256":  "7a4293182f93ae9537251b80de03308b2e9cb33e194711894ddf84377edf58bb",
+                         "required":  false,
+                         "category":  "source:uefi",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\Win7AndW2K8R2-KB3191566-x64.msu",
+                         "sha256":  "c51abfc65dff5f6858c0b9f6420caa0c166df7a6d8b484f8a3c68ea99f0032b0",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\Windows6.1-KB2999226-x64.msu",
+                         "sha256":  "43234d2986ca9b0de75d5183977964d161a8395c3396279ddfc9b20698e5bc34",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\windows6.1-kb3087873-v2-x64_098e3dc3e7133ba8a37b2e47260cd8cba960deb8.msu",
+                         "sha256":  "6d511fb126495579f681ecf5f4052dcb2c4c21154a0a9faa5d9d8ae06d4be538",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\windows6.1-kb3140245-x64_5b067ffb69a94a6e5f9da89ce88c658e52a0dec0.msu",
+                         "sha256":  "bc35e63a125eb2dce45971bedc7ef8a78706b7e26286aed0cf664999ad833eda",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\windows6.1-kb4474419-v3-x64_b5614c6cea5cb4e198717789633dca16308ef79c.msu",
+                         "sha256":  "99312df792b376f02e25607d2eb3355725c47d124d8da253193195515fe90213",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\windows6.1-kb4490628-x64_d3de52d6987f7c8bdc2c015dca69eac96047c76e.msu",
+                         "sha256":  "8075f6d889bcb27be6f52ed47081675e5bb8a5390f2f5bfe4ec27a2bb70cbf5e",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\uefi\\UefiSeven.efi",
+                         "sha256":  "0a44a256cda725c22f1daadcf093fc4660b7214e6437968a4c8e119aed02a947",
+                         "required":  false,
+                         "category":  "source:uefi",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\Windows6.1-KB2990941-v3-x64.msu",
+                         "sha256":  "d1acbdd8652d6c78ce284bf511f3a7f5f776a0a91357aca060039a99c6a93a16",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\hcswitch\\iusb3hcs.cat",
+                         "sha256":  "64d15e147cc114c8adadbe763896dce04d96f1211691cf07aa9c3ffd7a78f4be",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\hcswitch\\iusb3hcs.inf",
+                         "sha256":  "e22920e0062d5a4f049baa066fb2e17c9b21e0b1f9b6daa247f068ebd6deff76",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\hcswitch\\iusb3hcs.sys",
+                         "sha256":  "89666d6dcd5477ac50b2d73df9ded1aebc14fafba4120e705603842e7a85f133",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\hcswitch\\WdfCoInstaller01009.dll",
+                         "sha256":  "dc2fb85da7f6b58b514ee46ed3512b8c5ccbdbb4c51cbefd712b6e280adcba74",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3hub.cat",
+                         "sha256":  "e6b6daa1fb6e23da72ddc6baeb0e526279ace98954843fbdd8e180b9273f9421",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3hub.inf",
+                         "sha256":  "6a120389743a1e4dd25bd92ed7f405b68a0ca8dbfbc59809b5faeb8a6400ea93",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\IUsb3Hub.man",
+                         "sha256":  "eefc70358ed93d85fe0872dfb238fec460d594b76aa6d50d04e88f7e37f90996",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3hub.sys",
+                         "sha256":  "cd3e47d1a7439d545d7171dc7f17374932f389eb6a008c9906b26abbe050e62e",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3xhc.cat",
+                         "sha256":  "ac94266d27f1a813207c89513b38726566f3300eea54e7ba30f848f99830256f",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3xhc.inf",
+                         "sha256":  "d4d07e6854e08e80c4049be5a4b91284b75c2bc412863b53739651f06da079bf",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3xhc.man",
+                         "sha256":  "c57d5595cb9b9221c174d1603fbef3abbb3bbdd9e9a56b8d05e58afa14e5851a",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\intel-5.0.4.43v2\\xhci\\iusb3xhc.sys",
+                         "sha256":  "f9c2220f17f4d47883d525292254bb71d218c9b2ac1adebe3aaf23e3f050d286",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\hub\\amdhub30.cat",
+                         "sha256":  "635498c08c8a7ebd705d962616947207220085e9b4f8f532a57e97676ee5b731",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\hub\\amdhub30.inf",
+                         "sha256":  "0d40c2a7e403f22f5a465abecb7f8a8999f10c05e101425dc9be05c5c237b1d2",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\hub\\amdhub30.msi",
+                         "sha256":  "837936f33c5ba895b37507b7622703b1ddf2091ed242d57fa8f7689380dcbb74",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\hub\\ReleaseNote.txt",
+                         "sha256":  "d4a5d8971a5a9ad57452642a608cafebd99e6083dc81023db850af3c8e66b553",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\hub\\x64\\amdhub30.sys",
+                         "sha256":  "e6a0d1eac087cb28e75b6fba3b078e150914d1b4a06b833a889a665d47d4b18f",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\xhc\\amdxhc.cat",
+                         "sha256":  "1b146672174e6aee4f1b7dfa4195207cedd79c0f29288340d7e45b117feee568",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\xhc\\amdxhc.inf",
+                         "sha256":  "6df8f5c7b2e60a9b7c5e0f2db1c9922244d049f75a876e778ad0d47a15618789",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\xhc\\amdxhc.msi",
+                         "sha256":  "fb00ed8d94aa7b42f40bb32c83f141ca1ebdf978a0cca3f351c71619de28f3d6",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\xhc\\ReleaseNote.txt",
+                         "sha256":  "d4a5d8971a5a9ad57452642a608cafebd99e6083dc81023db850af3c8e66b553",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\Bolton\\xhc\\x64\\amdxhc.sys",
+                         "sha256":  "79276e2b216420afd2f9c269ad176a90d8592e8e159ca7e533d980a0ef99e6f7",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\hub\\amdhub30.cat",
+                         "sha256":  "635498c08c8a7ebd705d962616947207220085e9b4f8f532a57e97676ee5b731",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\hub\\amdhub30.inf",
+                         "sha256":  "0d40c2a7e403f22f5a465abecb7f8a8999f10c05e101425dc9be05c5c237b1d2",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\hub\\amdhub30.msi",
+                         "sha256":  "a0d378ccba39dae98a799c3b6cb0e16c6606d111687f5f66eaa6a8aa71599c80",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\hub\\ReleaseNote.txt",
+                         "sha256":  "d4a5d8971a5a9ad57452642a608cafebd99e6083dc81023db850af3c8e66b553",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\hub\\x64\\amdhub30.sys",
+                         "sha256":  "e6a0d1eac087cb28e75b6fba3b078e150914d1b4a06b833a889a665d47d4b18f",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\xhc\\amdxhc.cat",
+                         "sha256":  "1b146672174e6aee4f1b7dfa4195207cedd79c0f29288340d7e45b117feee568",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\xhc\\amdxhc.inf",
+                         "sha256":  "6df8f5c7b2e60a9b7c5e0f2db1c9922244d049f75a876e778ad0d47a15618789",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\xhc\\amdxhc.msi",
+                         "sha256":  "629eb32698563e9d3010ab0f0f3b67b39d1d027042790e48c6da741b7a83f483",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\xhc\\ReleaseNote.txt",
+                         "sha256":  "d4a5d8971a5a9ad57452642a608cafebd99e6083dc81023db850af3c8e66b553",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\amd-hp\\hseries\\xhc\\x64\\amdxhc.sys",
+                         "sha256":  "79276e2b216420afd2f9c269ad176a90d8592e8e159ca7e533d980a0ef99e6f7",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\flxhcic.cat",
+                         "sha256":  "486e9bbf2c47265592bd68ea104f5cdbe4461108867b7be95070251a1481e4ab",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\FLxHCIc.inf",
+                         "sha256":  "4fc5ba1dda3fdbcee8f8b28142d9dc85e5091e731eccb23d7f767ff930e374de",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\FLxHCIc.sys",
+                         "sha256":  "99f99a96a310b701981b55f287c3685cbbba3d7b810675c90dd78e4ce4e12180",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\FLxHCIm.exe",
+                         "sha256":  "1d2c7a3f989c24b772fc4c2bbc3fd62c6c67ba70a7a10013e7ea0a420c8d1590",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\FLxHCIu.exe",
+                         "sha256":  "5757f76ec737ce4551eed82acd533620212310ae4616976070920ea05c8c5ea9",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\MSVCR100.dll",
+                         "sha256":  "31e3deca909a48de0f809f8a0e54ea720cb6920a1427f9098a36ddea250da2c3",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\host\\WdfCoInstaller01009.dll",
+                         "sha256":  "18487b4ff94edccc98ed59d9fca662d4a1331c5f1e14df8db3093256dd9f1c3e",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\hub\\flxhcih.cat",
+                         "sha256":  "3d9270183c3b688082fdac22d35beaf7c84f74417338461c52b8848f2846b354",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\hub\\FLxHCIh.inf",
+                         "sha256":  "3a6a388897d1cd304520ebd703df9650bd5b1338817fe7bc6ba386497832af36",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\fresco\\hub\\FLxHCIh.sys",
+                         "sha256":  "c0d00e1bf4d501a1d6dc97b9de378867c9fdeff6b4e17054dc1f1ec8f958d4c8",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0401\\nusb3co.dll.mui",
+                         "sha256":  "e7fe3013aff05c2aa6c946d067bd2b2dc5e5b1ee9f334610523c94811a2858d9",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0404\\nusb3co.dll.mui",
+                         "sha256":  "f8441bcd062a3676210d58662f303e9304a0332305f1d13947b56cfe06dfd6ae",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0405\\nusb3co.dll.mui",
+                         "sha256":  "fe5b80559f57632e1658139d034df6226c4f083c54d0f603be234e8da636ad46",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0406\\nusb3co.dll.mui",
+                         "sha256":  "40bae89da2309d6608efe1c5b44cc74dda9247fc6d095372cc5f5de0c9554af6",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0407\\nusb3co.dll.mui",
+                         "sha256":  "8a490c13aef5aff8388ddc92993a3db7aa59f79ca46279f1019df8a1ba8aedf4",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0408\\nusb3co.dll.mui",
+                         "sha256":  "130d429fc24bd5e19e5f70b9d91f316bdd8715779f48070c842233bf8dd71e30",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0409\\nusb3co.dll.mui",
+                         "sha256":  "519b584b048a64f82cffca16f1efd7190cb015754a558d6bc5008739c00ee703",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\040A\\nusb3co.dll.mui",
+                         "sha256":  "e4d8b10eec46ab950d4507f632016affd8f4829025a7ab208e5a231651c932fb",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\040B\\nusb3co.dll.mui",
+                         "sha256":  "52ed3921e5cc281e917a9266186bdbac208c8754ae5f35847818d508a6028336",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\040C\\nusb3co.dll.mui",
+                         "sha256":  "57135879cf9d19d03a2c9474a9742eaeb811959dc4b0f0f30394fbbaef7f027e",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\040D\\nusb3co.dll.mui",
+                         "sha256":  "5ab3917c9307ede2b82d4d4f3f919cfaf58857e511bedb67ad5abd4896adaabe",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\040E\\nusb3co.dll.mui",
+                         "sha256":  "bb9cc92ab13f306298cb30b91ad41236dea9b6db7b12a98f1953d8feebf329fe",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0410\\nusb3co.dll.mui",
+                         "sha256":  "065bc9dc1ddd43013bb810fb8a57f9df9cff6850b434d679e1723405d3cf91a9",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0411\\nusb3co.dll.mui",
+                         "sha256":  "0bd5d8e33350589c0a3f93b08b2c1301df5a9b141364f1676bb15ebd57dc6eef",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0412\\nusb3co.dll.mui",
+                         "sha256":  "0142290260235d75969c8dd32db8c766c4530e81357de963d5220d6533f8f716",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0413\\nusb3co.dll.mui",
+                         "sha256":  "2cfd6fb82745c3c936528bd217081b2c88f5f9de158aa4555e188268921de430",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0414\\nusb3co.dll.mui",
+                         "sha256":  "4e41e2bcdad88fc8d69607821dfef1dd555f0bdfd28b3519849f09ba07eb5abc",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0415\\nusb3co.dll.mui",
+                         "sha256":  "4faee52c211cadfc60f6b458b6cc4d7edfa277d652b30b51a5ba76f58483c72c",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0416\\nusb3co.dll.mui",
+                         "sha256":  "54b31b00fc9828dbe871422c89aacd7d7ed06808966232009e924392e55b9f2b",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0419\\nusb3co.dll.mui",
+                         "sha256":  "a57ba489c5de27a37a697836d1d878b5a120b1395b6326e8ac75df8db822b034",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\041B\\nusb3co.dll.mui",
+                         "sha256":  "b129af1f36be2151ea2f8251d395b797fd530cfcb065fc6b410b6015d33976f1",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\041D\\nusb3co.dll.mui",
+                         "sha256":  "226de807f28bdbfc50d9105afbccc514bfc7ffbef3692a3dcb042a7b0d89584a",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\041E\\nusb3co.dll.mui",
+                         "sha256":  "ef560104cb4721fd8a44dccdb5748d2fb8674b77d0b1eef0a260928420866490",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\041F\\nusb3co.dll.mui",
+                         "sha256":  "6635000175f830ccb02e58451c75569dc8a6c4d26d28b520dc17e5362faa4242",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0424\\nusb3co.dll.mui",
+                         "sha256":  "2721a52fa0b6991340a744cdebafb984beacba9332b29682c3a7d0bdba2ae888",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0804\\nusb3co.dll.mui",
+                         "sha256":  "cdc97c6c0eb7652abf88b330562975a286ca27aa60461c55ab66332906955af9",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0816\\nusb3co.dll.mui",
+                         "sha256":  "657e034301c169c2c40905f845c986748584a4055aa928340003b8f6ed618701",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0C04\\nusb3co.dll.mui",
+                         "sha256":  "b991a0463acc9e57d24cb12eb9d3ae1a194ddcfb1fe6bfb22b51991e1acc61ca",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\0C0A\\nusb3co.dll.mui",
+                         "sha256":  "e4d8b10eec46ab950d4507f632016affd8f4829025a7ab208e5a231651c932fb",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\2C0A\\nusb3co.dll.mui",
+                         "sha256":  "e4d8b10eec46ab950d4507f632016affd8f4829025a7ab208e5a231651c932fb",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3co.dll",
+                         "sha256":  "71fbc67ed114bd5d3257c9afa26f27f18a33a444b6f669e282c27cc4360cc9d0",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3hub.cat",
+                         "sha256":  "7af127060e09d5dae656d38e1f6e9886ceaa4dfc68cd9acd63fde113946523ba",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3hub.inf",
+                         "sha256":  "268ebb28d4691806ed0f00e23ad06215faa8c96a80d1ec7761d44cd9b65f6de8",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3hub.sys",
+                         "sha256":  "a4dd5329448a684e4ec83aec229da468e074d54bcbdbb6d938274b46202cda18",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3xhc.cat",
+                         "sha256":  "98d1faf41c358d9a6a26b25a89a1e4de86e114cc8a5daeb33ea3f709392cb477",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3xhc.inf",
+                         "sha256":  "9ba62f8aa92d8a6056932aab07ac0df690b2b5efdbb001ed516e3c52cfed3130",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\renesas-2.1.19\\x64\\nusb3xhc.sys",
+                         "sha256":  "c21067f40656588203b8c938857b5598d201c59bd69f47715ef21eee536bb882",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\hotfixes\\01_windows6.1-kb4536952-x64_87f81056110003107fa0e0ec35a3b600ef300a14.msu",
+                         "sha256":  "ce902e3ca99d912e6ceb2f20f6051094b9ebe555440959a52ffd201607ed8084",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\hotfixes\\02_windows6.1-kb4534310-x64_4dc78a6eeb14e2eac1ede7381f4a93658c8e2cdc.msu",
+                         "sha256":  "6f6b4712fc2c58d4accdb5125574944121e85914630c6e0a043a3d34123c13b1",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\hotfixes\\03_windows6.1-kb4019990-x64_35cc310e81ef23439ba0ec1f11d7b71dd34adfe5.msu",
+                         "sha256":  "4ee562192cf21716f3c38cac3c2b17ef73b76708001d8a075d31df0996f0c6b3",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\updates\\hotfixes\\04_windows6.1-kb4532945-x64_d070fb06c4c56f70e4d2e891181028fa7c35694d.msu",
+                         "sha256":  "dcf0404286b151d0507127f711b6113c32f0e894e7c791f25b9daa69d908fa7f",
+                         "required":  false,
+                         "category":  "updates",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\ndp48-kb4532941-x64_3220ceb5d24711680ceb3dfef6d7847305185ea2.exe",
+                         "sha256":  "49d371db1d3216906dd6874db699ccdc3d60968ba4311e0982e40e232bac3a0b",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     }
+                 ],
+    "pendingVerification":  [
+                                "ISO oficial limpia Windows 7 SP1 x64 (no se ha suministrado una ISO que cumpla el contrato)",
+                                "Simplix UpdatePack7R2 y actualizaciones base de Microsoft Update Catalog",
+                                "Drivers x64 firmados o backports comunitarios revisados",
+                                "UefiSeven y binarios de aplicaciones del ModPack"
+                            ],
+    "generatedAt":  "2026-12-18T18:35:27Z"
+}

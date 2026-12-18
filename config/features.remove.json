@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "description": "Características opcionales que 04_debloat_optimize.ps1 retira con DISM offline. Por decisión del responsable del proyecto (2026-12-18) se conservan juegos, Media Center, gadgets, Visor XPS y Fax; solo se retiran herramientas de red antiguas que vienen apagadas. Seguridad (2026-12-18): también se retira Internet Explorer (Internet-Explorer-Optional-amd64; la ISO trae IE8 sin parches); el motor mshtml del sistema se conserva y Supermium es el navegador.",
+  "features": [
+    "TFTP",
+    "TelnetClient",
+    "SimpleTCP",
+    "Internet-Explorer-Optional-amd64"
+  ],
+  "protected": [
+    "Printing-Foundation-Features",
+    "NetFx3",
+    "MMCSS",
+    "Audiosrv",
+    "WMI",
+    "Task Scheduler",
+    "MpsSvc",
+    "Cryptographic Services",
+    "DHCP",
+    "DNS Client",
+    "Plug and Play"
+  ]
+}

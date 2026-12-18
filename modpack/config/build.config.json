@@ -1,0 +1,36 @@
+{
+  "projectName": "Win7-x64-Revival",
+  "version": "1.0.0",
+  "architecture": "amd64",
+  "profile": "Balanced-4GB",
+  "targetEdition": "Windows 7 PROFESSIONAL",
+  "autoDetectWimLocale": true,
+  "fallbackLocale": "es-ES",
+  "inputLocale": "080a:0000080a",
+  "timeZone": "Central America Standard Time",
+  "unattendMode": "assisted",
+  "maxWimSizeMB": 3800,
+  "autoSplitWimIfNeeded": true,
+  "disableWindowsUpdatePermanently": true,
+  "enableUefiSeven": true,
+  "enableChromebookDrivers": true,
+  "enableAcpiPatch": false,
+  "modpack": {
+    "autoDetectOnUsbAfterInstall": true,
+    "includeOfflineSdioDriverPacks": true,
+    "installWmf51": true,
+    "enableSimplewall": true,
+    "enableZeroPatchOption": true,
+    "enableExperimentalOneCoreApi": false,
+    "dnsProvider": "Quad9",
+    "defaultBrowser": "Supermium",
+    "includeLibreOffice": false
+  },
+  "vmEngine": "VirtualBox",
+  "paths": {
+    "adkDeploymentTools": "C:\\Program Files (x86)\\Windows Kits\\10\\Assessment and Deployment Kit\\Deployment Tools\\amd64",
+    "sevenZip": "C:\\Program Files\\7-Zip\\7z.exe",
+    "oscdimg": "C:\\Program Files\\MiniTool Partition Wizard 12\\oscdimg.exe",
+    "sourceIso": ".\\sources\\iso\\win7_sp1_x64.iso"
+  }
+}

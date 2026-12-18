@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Win7-x64-Revival-Builder - Plantilla unattend ASISTIDA (produccion).
+  Windows 7 SP1 x64 (build 7601), arquitectura amd64.
+
+  Esta plantilla automatiza el idioma nativo del WIM, el teclado, la aceptacion
+  del EULA, la omision de la solicitud de clave y la configuracion basica de OOBE.
+  NO incluye DiskConfiguration ni ImageInstall: Windows Setup debe detenerse en
+  la pantalla de seleccion de disco/particion para que el usuario elija el destino.
+  No se crean cuentas, no se configura AutoLogon y no se ejecutan comandos.
+
+  Marcadores que validate_unattend.ps1 sustituye desde config/build.config.json
+  y desde el locale detectado en work/detected_locale.txt:
+    LOCALE        -> UILanguage / SystemLocale / UserLocale (idioma nativo del WIM)
+    INPUT_LOCALE  -> InputLocale (distribucion de teclado)
+    TIME_ZONE     -> TimeZone de Windows
+
+  ProductKey: solo se declara WillShowUI=OnError y se omite Key. No se incluye
+  ninguna clave de producto ni mecanismo de evasion. Con Key omitida, Windows
+  Setup no recibe una clave; la activacion OEM/SLIC, si existe en el firmware,
+  la resuelve Windows y, si no existe, la licencia se introduce/activa despues
+  sin bloquear la instalacion (comportamiento final pendiente de validar en VM).
+
+  Nota: los valores de ProductKey/WillShowUI y OOBE/ProtectYourPC=3 son los
+  mecanismos documentados de Windows 7 para no pedir clave en Setup y no buscar
+  actualizaciones en OOBE. No se instalan paquetes de idioma adicionales.
+-->
+<unattend xmlns="urn:schemas-microsoft-com:unattend">
+  <settings pass="windowsPE">
+    <component name="Microsoft-Windows-International-Core-WinPE" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS" xmlns:wcm="http://schemas.microsoft.com/WMIConfig/2002/State" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <SetupUILanguage>
+        <UILanguage>{{LOCALE}}</UILanguage>
+      </SetupUILanguage>
+      <InputLocale>{{INPUT_LOCALE}}</InputLocale>
+      <SystemLocale>{{LOCALE}}</SystemLocale>
+      <UILanguage>{{LOCALE}}</UILanguage>
+      <UserLocale>{{LOCALE}}</UserLocale>
+    </component>
+    <component name="Microsoft-Windows-Setup" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS" xmlns:wcm="http://schemas.microsoft.com/WMIConfig/2002/State" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <UserData>
+        <AcceptEula>true</AcceptEula>
+        <FullName>Revival User</FullName>
+        <Organization>Revival</Organization>
+        <ProductKey>
+          <WillShowUI>OnError</WillShowUI>
+        </ProductKey>
+      </UserData>
+    </component>
+  </settings>
+  <settings pass="oobeSystem">
+    <component name="Microsoft-Windows-International-Core" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS" xmlns:wcm="http://schemas.microsoft.com/WMIConfig/2002/State" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <InputLocale>{{INPUT_LOCALE}}</InputLocale>
+      <SystemLocale>{{LOCALE}}</SystemLocale>
+      <UILanguage>{{LOCALE}}</UILanguage>
+      <UserLocale>{{LOCALE}}</UserLocale>
+    </component>
+    <component name="Microsoft-Windows-Shell-Setup" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS" xmlns:wcm="http://schemas.microsoft.com/WMIConfig/2002/State" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <OOBE>
+        <HideEULAPage>true</HideEULAPage>
+        <HideWirelessSetupInOOBE>true</HideWirelessSetupInOOBE>
+        <NetworkLocation>Work</NetworkLocation>
+        <ProtectYourPC>3</ProtectYourPC>
+      </OOBE>
+      <TimeZone>{{TIME_ZONE}}</TimeZone>
+    </component>
+  </settings>
+</unattend>

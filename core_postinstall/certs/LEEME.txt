@@ -1,0 +1,20 @@
+CERTIFICADOS RAÍZ OFFLINE — Core post-install
+================================================
+
+Coloca aquí certificados raíces de confianza en formato DER/PEM con extensión
+.cer, .crt o .pem. SetupComplete.cmd los importará individualmente al almacén
+Root local mediante:
+
+    certutil -addstore -f Root <archivo>
+
+Opcionalmente, si dispones del paquete oficial de raíces de Microsoft
+(rootsupd) con updroots.exe y authrootstl.cab, colócalos juntos en esta carpeta.
+SetupComplete.cmd expandirá el CAB y pasará las listas de confianza a
+updroots.exe. Esa herramienta no se redistribuye en este repositorio.
+
+Sin archivos aquí, SetupComplete.cmd continúa (no bloquea el inicio de sesión)
+y registra una advertencia en:
+    %ProgramData%\Win7Revival\Logs\SetupComplete.log
+
+No se descarga ningún certificado durante el setup. Verifica siempre la
+procedencia y fecha de los certificados que añadas.

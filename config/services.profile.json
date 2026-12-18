@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "description": "Modos de inicio de servicios offline para Windows 7 SP1 x64. 2=Automático, 3=Manual, 4=Deshabilitado. Los scripts de destino nunca dependen de estos valores en tiempo de ejecución.",
+  "startModeLegend": {
+    "2": "Automático",
+    "3": "Manual (demanda)",
+    "4": "Deshabilitado"
+  },
+  "profiles": {
+    "UltraLight-2GB": {
+      "wuauserv": 4,
+      "BITS": 4,
+      "WSearch": 4,
+      "SysMain": 4,
+      "RemoteRegistry": 4,
+      "HomeGroupListener": 4,
+      "HomeGroupProvider": 4,
+      "CscService": 4,
+      "TabletInputService": 4,
+      "WMPNetworkSvc": 4,
+      "WerSvc": 4,
+      "TrkWks": 4,
+      "WinRM": 4,
+      "Fax": 4,
+      "Spooler": 3,
+      "bthserv": 3,
+      "UxSms": 4,
+      "DiagTrack": 4,
+      "SSDPSRV": 4,
+      "upnphost": 4,
+      "iphlpsvc": 4
+    },
+    "Balanced-4GB": {
+      "wuauserv": 4,
+      "BITS": 3,
+      "WSearch": 4,
+      "SysMain": 3,
+      "RemoteRegistry": 4,
+      "HomeGroupListener": 4,
+      "HomeGroupProvider": 4,
+      "CscService": 4,
+      "TabletInputService": 4,
+      "WMPNetworkSvc": 4,
+      "WerSvc": 4,
+      "TrkWks": 4,
+      "WinRM": 4,
+      "Fax": 4,
+      "Spooler": 2,
+      "bthserv": 3,
+      "UxSms": 2,
+      "DiagTrack": 4,
+      "SSDPSRV": 4,
+      "upnphost": 4,
+      "iphlpsvc": 4
+    }
+  },
+  "reasonByService": {
+    "wuauserv": "Windows Update deshabilitado de forma permanente; imagen parcheada de fábrica.",
+    "BITS": "Evita transferencias y procesos huérfanos de actualización.",
+    "WSearch": "Evita picos de disco al 100 % en HDD, eMMC y SSD de gama baja.",
+    "SysMain": "Ahorra RAM con 2 GB; el ModPack lo desactiva también en SSD/eMMC.",
+    "RemoteRegistry": "Reduce la superficie de ataque remota.",
+    "HomeGroupListener": "Grupo Hogar está obsoleto y no es necesario en uso doméstico.",
+    "HomeGroupProvider": "Grupo Hogar está obsoleto y no es necesario en uso doméstico.",
+    "CscService": "Archivos sin conexión innecesarios en equipos personales rescatados.",
+    "TabletInputService": "Entrada Tablet PC innecesaria; no afecta teclado ni mouse.",
+    "WMPNetworkSvc": "Evita escaneo constante de bibliotecas multimedia compartidas.",
+    "WerSvc": "Informe de errores y recolección de telemetría innecesarios.",
+    "TrkWks": "Seguimiento de vínculos distribuidos innecesario en equipos domésticos.",
+    "WinRM": "Administración remota no necesaria y superficie de ataque corporativa.",
+    "Fax": "Servicio de fax heredado innecesario.",
+    "Spooler": "En 2 GB se activa bajo demanda; con 4 GB queda listo para imprimir.",
+    "bthserv": "Manual: solo arranca si el equipo tiene hardware Bluetooth compatible.",
+    "UxSms": "En 2 GB se evita la composición DWM/Aero; con 4 GB se conserva Aero ligero.",
+    "DiagTrack": "Telemetría (Connected User Experiences) que añade el rollup KB4534310; si no existe en la imagen se omite con WARN.",
+    "SSDPSRV": "Descubrimiento SSDP/UPnP: superficie de red innecesaria (seguridad-2026-12-18).",
+    "upnphost": "Host de dispositivos UPnP: superficie de red innecesaria (seguridad-2026-12-18).",
+    "iphlpsvc": "Túneles IPv6 Teredo/6to4/ISATAP: innecesarios en uso doméstico y vector de evasión del firewall (seguridad-2026-12-18)."
+  },
+  "runtimeOverrides": {
+    "ssdOrEmmc": {
+      "SysMain": 4,
+      "description": "AdaptiveMemory.ps1 lo aplica si Detect-StorageType.classifica el disco como SSD, NVMe o eMMC; no se puede saber desde el WIM offline."
+    }
+  }
+}
