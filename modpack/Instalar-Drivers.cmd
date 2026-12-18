@@ -5,8 +5,8 @@ rem  1) Pide permisos de Administrador.
 rem  2) Guarda un informe del hardware sin driver (antes y despues).
 rem  3) Instala los drivers incluidos en la carpeta "Drivers" (USB 3, NVMe, red...)
 rem     con pnputil: Windows solo aplica los que coinciden con el hardware real.
-rem  4) Abre SDIO en modo automatico con sus paquetes offline.
-rem  5) Si hay internet, abre SDIO para buscar y descargar los drivers que falten.
+rem  4) Abre SDIO con sus paquetes offline para elegir por categoria (no instala todo a ciegas).
+rem  5) Si hay internet, SDIO tambien puede descargar los drivers que falten desde su ventana.
 rem ============================================================================
 setlocal EnableExtensions EnableDelayedExpansion
 net session >nul 2>&1
@@ -47,9 +47,12 @@ for %%D in ("C:\RevivalTools\SDIO" "%BASE%payloads\SDIO") do (
 )
 if defined SDIO (
   echo        SDIO encontrado: !SDIO!
+  echo        Se abre SDIO: marque solo los drivers que falten o la categoria que necesite
+  echo        (por ejemplo Video, Audio, Red) y pulse "Instalar". No marque "todo" a ciegas.
   pushd "!SDIO!\.."
-  rem Opciones verificadas 2026-12-18: -autoinstall/-autoclose (corregidas en SDIO 2.0.6.889; R894 es posterior), -license acepta la licencia, -norestorepnt omite punto de restauracion.
-  start "" /wait "!SDIO!" -license -norestorepnt -autoinstall -autoclose
+  rem sdio-por-categorias-2026-12-18: DRIVER_COMPATIBILITY.md pide instalar por categorias, nunca todo a ciegas;
+  rem por eso ya no se usa -autoinstall. -license acepta la licencia; se mantiene el punto de restauracion.
+  start "" /wait "!SDIO!" -license
   popd
 ) else (
   echo        SDIO no encontrado. Ejecute primero el ModPack o Install-DriversSDIO.ps1.
@@ -61,12 +64,14 @@ ping -n 1 -w 2000 1.1.1.1 >nul 2>&1
 if errorlevel 1 (
   echo        Sin internet: cuando se conecte, vuelva a ejecutar este archivo.
 ) else (
-  if defined SDIO (
-    echo        Con internet: se abre SDIO para descargar los drivers que falten.
-    pushd "!SDIO!\.."
-    rem -checkupdates es opcion de script/cfg, no de linea de comandos: se abre SDIO normal para que busque y descargue.
-    start "" "!SDIO!" -license
-    popd
+  echo        Con internet: si aun falta algun driver, vuelva a abrir SDIO y use su boton para descargar
+  echo        solo los paquetes de la categoria que necesite.
+)
+rem Equipos AMD: paquete oficial de chipset para Windows 7 (amd-chipset-2026-12-18).
+for %%A in ("%BASE%payloads\apps\amd-chipset-win7\AMD_Chipset_Software_Win7_*.exe") do if exist "%%~A" (
+  wmic cpu get Manufacturer | find /i "AMD" >nul && (
+    echo        Equipo AMD detectado: se abre el instalador oficial de chipset AMD para Windows 7.
+    start "" /wait "%%~A"
   )
 )
 

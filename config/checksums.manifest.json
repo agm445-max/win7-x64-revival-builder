@@ -2333,6 +2333,13 @@
                          "required":  false,
                          "category":  "driver:usb3",
                          "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\apps\\amd-chipset-win7\\AMD_Chipset_Software_Win7_2.17.25.506.exe",
+                         "sha256":  "67ec549946f804d5d764ca042d2572465194bdcde453ca7ab80829445d1c7d0a",
+                         "required":  false,
+                         "category":  "source:apps",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
                      }
                  ],
     "pendingVerification":  [
@@ -2341,5 +2348,5 @@
                                 "Drivers x64 firmados o backports comunitarios revisados",
                                 "UefiSeven y binarios de aplicaciones del ModPack"
                             ],
-    "generatedAt":  "2026-12-18T19:22:55Z"
+    "generatedAt":  "2026-12-18T19:26:06Z"
 }
