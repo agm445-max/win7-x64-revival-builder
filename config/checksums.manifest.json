@@ -2291,6 +2291,48 @@
                          "required":  false,
                          "category":  "driver:lan",
                          "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\amd64\\asmthub3.sys",
+                         "sha256":  "a9df6d6bea27d3fbc529cb70b8d0df4004f33bec340fe7b347a22c7c534c75a5",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\amd64\\asmtxhci.sys",
+                         "sha256":  "6dd9c0148a18662e6515717dce0732b5ede3ed9aec37abac89166216b816b43d",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\asmthub3.cat",
+                         "sha256":  "c2ae96aa1ff0e675147249c6173f2e81634fc4b072f5299c00394e6320edfbbe",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\asmthub3.inf",
+                         "sha256":  "55d5844649a808baab4f4cc0ad28bfd1697c6f7e951e260fb39e46ec3c8dc614",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\asmtxhci.cat",
+                         "sha256":  "dea6b66b80f1953704451eba4f7bdc0b8989a8764ec5561640c9f039ba6cf297",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
+                     },
+                     {
+                         "path":  "sources\\drivers\\usb3\\asmedia-1.16.48.1\\asmtxhci.inf",
+                         "sha256":  "d981c34be6b4a983461cc0f6aff26c6f3016a9f77826c611f3a22e436c36645c",
+                         "required":  false,
+                         "category":  "driver:usb3",
+                         "notes":  "Hash calculado por 00_research_and_catalog.ps1; procedencia y firma no verificadas."
                      }
                  ],
     "pendingVerification":  [
@@ -2299,5 +2341,5 @@
                                 "Drivers x64 firmados o backports comunitarios revisados",
                                 "UefiSeven y binarios de aplicaciones del ModPack"
                             ],
-    "generatedAt":  "2026-12-18T19:18:29Z"
+    "generatedAt":  "2026-12-18T19:22:55Z"
 }
