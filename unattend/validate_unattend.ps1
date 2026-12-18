@@ -499,9 +499,34 @@ function Test-UnattendSemantics {
                 elseif ($createdIds -notcontains [int]$partitionIdValue) { Add-Error ($Label + ': ModifyPartition referencia PartitionID ' + $partitionIdValue + ' que no fue creado por CreatePartition.') }
             }
 
+            # fullauto-uefi-2026-12-18: layout UEFI/GPT documentado (EFI 100 FAT32 + MSR 128 + Primary NTFS C).
+            if ($Mode -eq 'fullauto-uefi') {
+                $expectTypes = @('EFI', 'MSR', 'Primary')
+                if ($creates.Count -ne 3) { Add-Error ($Label + ': layout UEFI/GPT exige 3 CreatePartition (EFI, MSR, Primary); encontradas: ' + $creates.Count + '.') }
+                else {
+                    for ($ci = 0; $ci -lt 3; $ci++) {
+                        $cn = $creates[$ci]
+                        $tn = $cn.SelectSingleNode('u:Type', $nsm); $on = $cn.SelectSingleNode('u:Order', $nsm)
+                        if ($null -eq $tn -or $tn.InnerText.Trim() -cne $expectTypes[$ci]) { Add-Error ($Label + ': layout UEFI/GPT: CreatePartition ' + ($ci + 1) + ' debe ser ' + $expectTypes[$ci] + '.') }
+                        if ($null -eq $on -or $on.InnerText.Trim() -cne [string]($ci + 1)) { Add-Error ($Label + ': layout UEFI/GPT: CreatePartition ' + ($ci + 1) + ' debe tener Order ' + ($ci + 1) + '.') }
+                    }
+                    $efiSize = $creates[0].SelectSingleNode('u:Size', $nsm)
+                    if ($null -eq $efiSize -or (ConvertTo-IntOrNull -Value $efiSize.InnerText) -lt 100) { Add-Error ($Label + ': layout UEFI/GPT: la particion EFI debe medir al menos 100 MB.') }
+                    $extendNode = $creates[2].SelectSingleNode('u:Extend', $nsm)
+                    if ($null -eq $extendNode -or $extendNode.InnerText.Trim() -cne 'true') { Add-Error ($Label + ': layout UEFI/GPT: la particion Primary debe tener Extend=true.') }
+                }
+                $efiFat = $false; $winOk = $false
+                foreach ($mn in $modifies) {
+                    $partNode = $mn.SelectSingleNode('u:PartitionID', $nsm); $fmt = $mn.SelectSingleNode('u:Format', $nsm); $let = $mn.SelectSingleNode('u:Letter', $nsm)
+                    if ($null -ne $partNode -and $partNode.InnerText.Trim() -ceq '1' -and $null -ne $fmt -and $fmt.InnerText.Trim() -ceq 'FAT32') { $efiFat = $true }
+                    if ($null -ne $partNode -and $partNode.InnerText.Trim() -ceq '3' -and $null -ne $fmt -and $fmt.InnerText.Trim() -ceq 'NTFS' -and $null -ne $let -and $let.InnerText.Trim() -ceq 'C') { $winOk = $true }
+                }
+                if (-not $efiFat) { Add-Error ($Label + ': layout UEFI/GPT: la particion 1 (EFI) debe formatearse FAT32.') }
+                if (-not $winOk) { Add-Error ($Label + ': layout UEFI/GPT: la particion 3 debe ser NTFS con letra C.') }
+            }
             # Layout BIOS/MBR documentado en la plantilla:
             # una unica particion primaria, Extend=true, activa, NTFS, letra C.
-            if ($creates.Count -ne 1) {
+            elseif ($creates.Count -ne 1) {
                 Add-Error ($Label + ': el layout BIOS/MBR documentado exige exactamente una CreatePartition; encontradas: ' + $creates.Count + '.')
             }
             else {
@@ -513,7 +538,8 @@ function Test-UnattendSemantics {
                 if ($null -eq $extendNode -or $extendNode.InnerText.Trim() -cne 'true') { Add-Error ($Label + ': layout BIOS/MBR: CreatePartition/Extend debe ser true (una particion que ocupa el disco).') }
                 if ($null -eq $createOrderNode -or $createOrderNode.InnerText.Trim() -cne '1') { Add-Error ($Label + ': layout BIOS/MBR: CreatePartition/Order debe ser 1.') }
             }
-            if ($modifies.Count -ne 1) {
+            if ($Mode -eq 'fullauto-uefi') { }
+            elseif ($modifies.Count -ne 1) {
                 Add-Error ($Label + ': el layout BIOS/MBR documentado exige exactamente una ModifyPartition; encontradas: ' + $modifies.Count + '.')
             }
             else {
@@ -565,7 +591,9 @@ function Test-UnattendSemantics {
                 $installDiskNode = $installToNode.SelectSingleNode('u:DiskID', $nsm)
                 $installPartNode = $installToNode.SelectSingleNode('u:PartitionID', $nsm)
                 if ($null -eq $installDiskNode -or $installDiskNode.InnerText.Trim() -cne '0') { Add-Error ($Label + ': InstallTo/DiskID debe ser 0.') }
-                if ($null -eq $installPartNode -or $installPartNode.InnerText.Trim() -cne '1') { Add-Error ($Label + ': InstallTo/PartitionID debe ser 1 (unica particion primaria creada en el disco 0).') }
+                $expectedInstallPart = '1'
+                if ($Mode -eq 'fullauto-uefi') { $expectedInstallPart = '3' }
+                if ($null -eq $installPartNode -or $installPartNode.InnerText.Trim() -cne $expectedInstallPart) { Add-Error ($Label + ': InstallTo/PartitionID debe ser ' + $expectedInstallPart + ' (particion Windows del disco 0 en modo ' + $Mode + ').') }
             }
             $availablePartNode = $osImage.SelectSingleNode('u:InstallToAvailablePartition', $nsm)
             if ($null -ne $availablePartNode -and $availablePartNode.InnerText.Trim() -cne 'false') { Add-Error ($Label + ': OSImage/InstallToAvailablePartition debe ser false cuando se usa InstallTo.') }
@@ -586,8 +614,8 @@ function Test-UnattendSemantics {
 $modeValue = $Mode
 if ($null -eq $modeValue) { $modeValue = '' }
 $modeNormalized = $modeValue.Trim().ToLowerInvariant()
-if ($modeNormalized -ne 'assisted' -and $modeNormalized -ne 'fullauto') {
-    Add-Error ('Modo no valido: "' + $modeValue + '". Valores permitidos: assisted (por defecto) o fullauto.')
+if ($modeNormalized -ne 'assisted' -and $modeNormalized -ne 'fullauto' -and $modeNormalized -ne 'fullauto-uefi') {
+    Add-Error ('Modo no valido: "' + $modeValue + '". Valores permitidos: assisted (por defecto), fullauto (QA BIOS/MBR) o fullauto-uefi (QA UEFI/GPT).')
     $modeNormalized = ''
 }
 

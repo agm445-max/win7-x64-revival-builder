@@ -11,6 +11,7 @@
 | Fase 4: DISM código 87 al retirar características | DISM de Win7 offline no admite `/Remove` | Reintento solo con `/Disable-Feature` | Corregido y compilado |
 | Fase 4: `Access is denied` en claves de servicios (TrkWks) | Claves propiedad de TrustedInstaller | Toma de propiedad solo en colmenas offline `HKLM\W7R_*` | Corregido y compilado |
 | La compilación queda «ARTEFACTO DE DESARROLLO» | Faltaba Simplix (`-SkipSimplix -AllowIncomplete`) | `updateSource=microsoft-rollup`: rollup oficial KB4534310 + SSU KB4536952 | Corregido en código |
+| QA automática en VM UEFI imposible (fullauto solo BIOS/MBR) | Windows 7 Setup en UEFI exige GPT (EFI + MSR + primaria) | Plantilla `autounattend.fullauto-uefi.xml` y modo `fullauto-uefi` en el validador | Implementado y validado (6 combinaciones); sin prueba en VM aún |
 
 | Código / Síntoma | Causa raíz en Windows 7 x64 | Mitigación automatizada en el Builder | Estado / límite |
 | --- | --- | --- | --- |
