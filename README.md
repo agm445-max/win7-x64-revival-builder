@@ -16,6 +16,8 @@
 >
 > *Repositorio público:* las bitácoras internas (1, 2, 3 y `SOURCE_ISO_AUDIT.md`), los resultados de compilación (7) y el prompt original (8) se conservan solo en el equipo de desarrollo y no se publican.
 
+**Creado por Kevin Mejia (Sommeliere) · [Brecilia Music Universe](https://brecilia.com).** Proyecto comunitario para darle una segunda vida a las computadoras de poca memoria.
+
 Kit modular, auditable y de código abierto para construir dos artefactos complementarios a partir de una ISO oficial limpia de Windows 7 SP1 x64:
 
 1. **Artefacto 1 — ISO Core liviana** (`Win7_x64_Revival_Core.iso`): imagen x64 parcheada de fábrica, con prerrequisitos SHA-2/TLS/NVMe, drivers esenciales, Optimización Base, hardening offline y arranque dual BIOS/UEFI + UEFI Class 3 mediante UefiSeven. Se controla que `install.wim` no supere 3800 MB o se divide automáticamente en `.swm` para FAT32.

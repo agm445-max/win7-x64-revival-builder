@@ -56,6 +56,18 @@ Windows 7 no arranca con Secure Boot activo. En equipos UEFI modernos entra en e
 6. Antes del primer inicio de sesión, `SetupComplete.cmd` importa los certificados raíz offline disponibles e intenta registrar la oferta del ModPack. El registro está en `%ProgramData%\Win7Revival\Logs\SetupComplete.log`. Si no se aportaron certificados, verás una advertencia: importa tus raíces verificadas antes de depender de HTTPS.
 7. Inicia sesión con tu cuenta. Si el ModPack está en una unidad D:–Z:, aparecerá un cuadro en español preguntando si deseas aplicar las mejoras. Pulsa **No** si prefieres revisar antes o hacerlo manualmente. No se instala nada sin tu consentimiento.
 
+## 4b. Modo de instalación avanzada (WinNTSetup) — para equipos donde el instalador no ve teclado o disco
+
+Úsalo si el instalador de Windows 7 se queda sin teclado/mouse (USB 3), no encuentra el disco (NVMe o Intel VMD) o se cuelga en hardware muy nuevo.
+
+1. Arranca un **Windows PE de Windows 10/11** (por ejemplo, el instalador de Windows 10 con *Shift+F10*, o un PE de rescate). Ese entorno sí reconoce USB 3, NVMe y VMD.
+2. Abre **WinNTSetup** (gratuito) y elige como origen `sources\install.wim` de tu ISO Win7 Revival.
+3. Elige la partición de arranque y la de destino (BIOS/MBR o UEFI/GPT según tu equipo).
+4. En *Drivers*, apunta a la carpeta **`Drivers`** del ModPack (USB 3 Intel, AMD, Renesas y Fresco); agrega ahí los drivers de tu equipo si los tienes (NVMe, VMD/RST, red).
+5. Aplica y reinicia: el equipo arranca directo en Windows 7 con los drivers ya inyectados, y sigues en el paso 5b de la sección anterior.
+
+Este método no lo automatiza el proyecto y depende de una herramienta de terceros; úsalo solo si el instalador normal falla.
+
 ## 5. Aplicar Win7_x64_Revival_ModPack
 
 El ModPack es independiente de la ISO. Al construirlo con todos los insumos lleva los instaladores en `payloads\apps`, SDIO en `payloads\SDIO`, la carpeta `Drivers\` y el instalador de drivers de un clic `Instalar-Drivers.cmd`. Si falta algún instalador, el ModPack lo avisa y continúa con el resto; nunca simula una instalación.

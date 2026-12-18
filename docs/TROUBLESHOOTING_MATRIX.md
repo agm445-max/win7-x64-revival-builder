@@ -1,6 +1,16 @@
 # Matriz de errores conocidos, causas y mitigaciones
 
-**Alcance.** Esta matriz cubre los síntomas previstos en el proyecto y los hallazgos reales de esta entrega. Una mitigación marcada como *implementada* significa que existe código y pruebas estáticas/aisladas; **no** que se haya reproducido en una instalación Windows 7 real. Las pruebas reales de VM/hardware siguen pendientes por falta de insumos y elevación.
+**Alcance.** Esta matriz cubre los síntomas previstos en el proyecto y los hallazgos reales de esta entrega. Una mitigación marcada como *implementada* significa que existe código y pruebas estáticas/aisladas; **no** que se haya reproducido en una instalación Windows 7 real. **Actualización 18-12-2026:** los insumos ya existen (KB base, KB2990941, rollup final KB4534310, drivers USB 3 Intel/AMD/Renesas/Fresco firmados, UefiSeven) y se compiló como Administrador; las pruebas en VM/hardware siguen pendientes.
+
+**Hallazgos reales de compilación (18-12-2026):**
+
+| Síntoma | Causa | Arreglo | Estado |
+| --- | --- | --- | --- |
+| Fase 3 aborta: «FALTA DRIVER/COMPONENTE drivers/nvme, ahci, lan, wifi, chromebook» | Las cinco categorías eran obligatorias | `optionalDriverCategories` en `build.config.json` (NVMe = KB2990941, AHCI = msahci de Win7, LAN/Wi-Fi = SDIO); `enableChromebookDrivers=false` sin drivers | Corregido en código; confirmar en la próxima compilación |
+| `BUILD_REPORT.md` dice «hardening controles declarados=0» | `applied` llega de JSON como PSCustomObject | `07_build_iso.ps1` cuenta propiedades de PSCustomObject | Corregido en código |
+| Fase 4: DISM código 87 al retirar características | DISM de Win7 offline no admite `/Remove` | Reintento solo con `/Disable-Feature` | Corregido y compilado |
+| Fase 4: `Access is denied` en claves de servicios (TrkWks) | Claves propiedad de TrustedInstaller | Toma de propiedad solo en colmenas offline `HKLM\W7R_*` | Corregido y compilado |
+| La compilación queda «ARTEFACTO DE DESARROLLO» | Faltaba Simplix (`-SkipSimplix -AllowIncomplete`) | `updateSource=microsoft-rollup`: rollup oficial KB4534310 + SSU KB4536952 | Corregido en código |
 
 | Código / Síntoma | Causa raíz en Windows 7 x64 | Mitigación automatizada en el Builder | Estado / límite |
 | --- | --- | --- | --- |

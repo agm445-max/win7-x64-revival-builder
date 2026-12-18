@@ -1040,7 +1040,7 @@ try {
 
     $form = New-Object System.Windows.Forms.Form
     $form.Text = 'Centro Win7 Revival'
-    $form.ClientSize = New-Object System.Drawing.Size(760, 574)
+    $form.ClientSize = New-Object System.Drawing.Size(760, 598)
     $form.StartPosition = 'CenterScreen'
     $form.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::FixedSingle
     $form.MaximizeBox = $false
@@ -1147,6 +1147,15 @@ try {
     $footer.Location = New-Object System.Drawing.Point(24, 536)
     $footer.Size = New-Object System.Drawing.Size(600, 16)
     $form.Controls.Add($footer)
+
+    # creditos-2026-12-18: autoría del proyecto
+    $credits = New-Object System.Windows.Forms.Label
+    $credits.Text = 'Win7 Revival por Kevin Mejia (Sommeliere) · Brecilia Music Universe  —  github.com/agm445-max/win7-x64-revival-builder'
+    $credits.ForeColor = [System.Drawing.Color]::FromArgb(21, 50, 74)
+    $credits.Font = New-Object System.Drawing.Font('Segoe UI', 8.0, [System.Drawing.FontStyle]::Bold)
+    $credits.Location = New-Object System.Drawing.Point(24, 562)
+    $credits.Size = New-Object System.Drawing.Size(712, 18)
+    $form.Controls.Add($credits)
 
     $closeMain = New-Object System.Windows.Forms.Button
     $closeMain.Text = 'Cerrar'

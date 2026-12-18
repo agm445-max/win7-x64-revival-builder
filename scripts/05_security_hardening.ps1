@@ -356,6 +356,20 @@ try {
         Write-Log ('Hardening verificado [' + [string]$spec.Hive + '] ' + [string]$spec.Key + '\' + [string]$spec.Name + ' = ' + [string]$actual + ' (REG_DWORD).') 'OK'
     }
 
+    # --- 1b) Creditos en Propiedades del sistema (creditos-2026-12-18; REG_SZ, no es seguridad) ----
+    $oemKey = $hiveSoftware + '\Microsoft\Windows\CurrentVersion\OEMInformation'
+    $oemValues = [ordered]@{
+        Manufacturer = 'Win7 Revival por Kevin Mejia (Sommeliere) - Brecilia Music Universe'
+        SupportURL   = 'https://github.com/agm445-max/win7-x64-revival-builder'
+    }
+    foreach ($oemName in $oemValues.Keys) {
+        $oemExpected = [string]$oemValues[$oemName]
+        Set-OfflineRegistryValue -KeyPath $oemKey -Name $oemName -Type 'REG_SZ' -Value $oemExpected
+        $oemInfo = Get-W7RRegistryValue -KeyPath $oemKey -Name $oemName
+        if (-not $oemInfo.ValueExists -or [string]$oemInfo.Value -ne $oemExpected) { throw ('Verificacion fallida de OEMInformation\' + $oemName) }
+        Write-Log ('Creditos verificados: OEMInformation\' + $oemName + ' = ' + $oemExpected) 'OK'
+    }
+
     # --- 2) DependOnService de LanmanWorkstation (REG_MULTI_SZ) -------------
     $wsKey = $hiveSystem + '\' + $script:W7RControlSet + '\Services\LanmanWorkstation'
     $depName = 'DependOnService'

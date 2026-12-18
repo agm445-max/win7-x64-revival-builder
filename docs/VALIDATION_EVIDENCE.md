@@ -5,6 +5,16 @@
 
 Esta separación es deliberada: **lo que se ejecutó realmente** se distingue de las pruebas simuladas y de lo que queda pendiente en Windows 7. Los resultados de simulación prueban la lógica del código con dobles de prueba; no acreditan una instalación ni un arranque real.
 
+## 0. Actualización 18-12-2026 (tarde)
+
+| Prueba | Resultado |
+| --- | --- |
+| Compilación real como Administrador, `-Target Core` (09:42) | Todas las etapas `ok`; ISO de desarrollo de 3.1 GB, `install.wim` de 2.7 GB (apto FAT32). Sin pruebas en VM |
+| Compilación real `-Target All` (12:22) | Fases 1–2 `ok`; Fase 3 abortó por categorías de drivers vacías (corregido luego con `optionalDriverCategories`); ModPack `ok` |
+| Paquetes oficiales de Microsoft descargados del Catálogo (KB4536952, KB4534310, KB4019990, KB4532945, KB4532941) | Firma Authenticode válida de Microsoft y SHA-1 igual al nombre del archivo |
+| `Test-RevivalProject.ps1` y `Test-PureHelpers.ps1` tras los cambios de seguridad, actualizaciones y créditos | **50/50** y **67/67** |
+| Instalación en VM o hardware real | **Pendiente** (VM VMware preparada) |
+
 ## 1. Ejecutado por el líder sobre el proyecto real
 
 | Prueba | Resultado | Evidencia |
